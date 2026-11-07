@@ -1600,6 +1600,143 @@
         "DLA Piper, FDA Warning Letter Highlights Risks of Using AI in Drug Manufacturing (April 2026) — https://www.dlapiper.com/en/insights/publications/2026/04/fda-warning-letter-highlights-risks-of-using-ai-in-drug-manufacturing",
         "Clarkston Consulting, FDA Warning Letter for Inappropriate AI Use — https://clarkstonconsulting.com/insights/fda-warning-letter-for-inappropriate-ai-use/"
       ]
+    },
+    {
+      "id": "marta-2026-11-09-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "67% of supply chain leaders trust AI more than they did a year ago. Only 10% would actually let it make the call alone.",
+        "Confidence in AI is climbing fast across supply chain teams. The appetite to let it decide alone isn't climbing at all.",
+        "Ask supply chain leaders if they trust AI more this year. Most say yes. Ask if they'd let it decide without them, and the number drops to one in ten."
+      ],
+      "caption": "67% of supply chain leaders say they trust AI more than they did a year ago. Only 10% would let it make a supply chain decision on its own.\n\nThat's RELEX Solutions' State of Supply Chain 2026 report, based on a January 2026 survey of 514 retail, manufacturing, and wholesale leaders fielded by Researchscape.\n\n→ 67% report rising confidence in AI for supply chain decisions over the past year\n→ 54% want AI to generate the recommendation, with a person making the final call\n→ Only 10% would trust AI to decide fully on its own\n→ 71% still plan to keep investing in generative and agentic AI over the next three to five years\n\nRead those together and the real finding isn't \"AI is winning trust.\" It's that trust is being built around a specific shape: a recommendation layer with a named decision-maker standing behind it, not a black box making the call unsupervised.\n\nThat's not caution slowing adoption down. It's the actual design spec most supply chains are quietly building toward.\n\nIn your own planning process, which decisions already get made by a model with nobody required to sign off, and did anyone decide that on purpose?",
+      "hashtags": "#SupplyChain #AIStrategy #SupplyChainManagement #DemandPlanning #DigitalTransformation",
+      "imageIdea": "A quiet supply-chain planning desk at dusk, a widescreen monitor glowing with an abstract blurred ranked list of recommendation cards, one card highlighted in amber beside an empty checkbox awaiting approval, a second monitor beside it showing a faint pending-approval icon, an empty ergonomic chair pushed back from the desk, cool blue ambient lighting with a warm amber accent, shallow depth of field, editorial corporate-technology photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Supply Chain & AI",
+        "title": [
+          "Confidence in AI is up.",
+          "Trust in autonomy isn't."
+        ],
+        "big": "10%"
+      },
+      "sources": [
+        "AJOT, RELEX Report: AI Moves Into Core Supply Chain Decisions as Volatility Persists — https://www.ajot.com/news/relex-report-ai-moves-into-core-supply-chain-decisions-as-volatility-persists",
+        "Supply Chain 24/7, AI Isn't Replacing Planners, It's Sitting Beside Them in Daily Decisions — https://www.supplychain247.com/article/ai-not-replacing-supply-chain-planners-relex-report",
+        "RELEX Solutions, RELEX Report: AI Moves Into Core Supply Chain Decisions as Volatility Persists — https://www.relexsolutions.com/news/relex-report-ai-moves-into-core-supply-chain-decisions-",
+        "Inside Logistics, AI adoption accelerates in supply chain planning: RELEX report — https://www.insidelogistics.ca/artificial-intelligence-ai/ai-adoption-accelerates-in-supply-chain-planning-relex-report/"
+      ]
+    },
+    {
+      "id": "marta-2026-11-10-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Counterfeiters are using the same generative AI your marketing team uses to launch a product. They're using it to fake one.",
+        "One brand-protection firm found 138 different medicines faked across 690 listings in a single 72-hour sweep of two social platforms.",
+        "Everyone's asking how AI protects the pharma supply chain. For some brands, the fake-website count went up 70-fold in a year."
+      ],
+      "caption": "Counterfeiters are using the same generative AI your marketing team uses to launch a product. They're using it to fake one.\n\nMarqVision CEO Mark Lee told Pharmaceutical Commerce that for some brands, the number of fake websites selling their products rose 70-fold over twelve months. In a single 72-hour sweep of Facebook and Instagram, his team found 138 distinct pharma drugs faked across 690 listings.\n\n→ Sellers now lead with product images instead of text descriptions, which defeats keyword-based brand-monitoring tools built for an earlier kind of fraud\n→ The same generative tools that replicate packaging detail also manipulate search ranking, so a fake storefront can outrank the real one\n→ The fake listings don't stay on two platforms - they extend into thousands of Telegram channels selling the same products\n\nSerialization proves a barcode on a real package is real. It says nothing about the website, the marketplace listing, or the chat channel selling a package that was never yours.\n\nThe AI conversation in pharma is almost entirely about the model inside your four walls. Does your brand-protection program search for your product's image across marketplaces, or only for its name?",
+      "hashtags": "#PharmaSupplyChain #Counterfeiting #BrandProtection #Pharma #SupplyChainRisk",
+      "imageIdea": "A dim online storefront displayed on a laptop screen in a home office at night, the screen showing a blurred, illegible grid of medicine box product photos that looks almost convincing but subtly off, a genuine pharmaceutical box sitting on the desk beside the laptop for comparison with crisp packaging against the screen's warped blurred version, cool blue screen glow mixed with warm desk lamp light, shallow depth of field, editorial photojournalism style, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Pharma & AI",
+        "title": [
+          "AI isn't just fighting counterfeits.",
+          "It's helping make them."
+        ],
+        "big": "70x"
+      },
+      "sources": [
+        "Pharmaceutical Commerce, Counterfeiters Target Fragmented Pharma Supply Chains Through Digital Marketplaces — https://www.pharmaceuticalcommerce.com/view/counterfeiters-target-fragmented-pharma-supply-chains-through-digital-marketplaces",
+        "Pharmaceutical Commerce, AI Fuels Surge in Counterfeit Drug Websites — https://www.pharmaceuticalcommerce.com/view/ai-fuels-surge-counterfeit-drug-websites",
+        "Pharmaceutical Commerce, AI-Powered Counterfeit Drug Schemes Threaten Patient Safety — https://www.pharmaceuticalcommerce.com/view/ai-powered-counterfeit-drug-schemes-threat-patient-safety"
+      ]
+    },
+    {
+      "id": "marta-2026-11-11-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "73% of mid-market manufacturers are testing AI right now. None of them have it fully deployed.",
+        "Every mid-market manufacturer Kaufman Rossin surveyed is testing AI. Not one has it running company-wide.",
+        "The AI pilot on your floor started over a year ago. It's still called a pilot. Here's the usual reason."
+      ],
+      "caption": "73% of mid-market manufacturers are testing AI right now. None of them have it fully deployed.\n\nThat's Kaufman Rossin's 2026 research on mid-market manufacturers, reported by MarketScale. Not one surveyed company has reached full, company-wide AI deployment - every one of them is still running pilots.\n\n→ 73% remain in an AI testing phase, regardless of how long the pilot has been running\n→ Only 27% have a data warehouse or data lake in place, versus 60% across the broader mid-market\n→ Every new AI pilot without that foundation starts over - new integration, new data mapping, new validation, from zero\n\nThe pattern isn't a weak model. It's a floor where the forecasting tool, the ERP, and the maintenance log have never been asked to agree on the same number before. An algorithm dropped into that gap doesn't fail loudly. It just never graduates past pilot.\n\nThat's the part that rarely makes the budget slide: the data warehouse is the unglamorous line item that decides whether next year's AI pilot is still a pilot, or finally running the floor.\n\nBefore your next AI pilot gets approved, does it have a data foundation to plug into, or is it building its own on the way in?",
+      "hashtags": "#Manufacturing #Industry40 #AIAdoption #DataStrategy #OperationalExcellence",
+      "imageIdea": "An aging mid-size manufacturing plant floor at dusk, a single tablet mounted on a workbench displaying an abstract blurred half-built data pipeline diagram with disconnected nodes, scattered loose ethernet cables coiled beside an old beige server tower in the corner, dim fluorescent overhead lighting mixed with a cool blue monitor glow, shallow depth of field, cinematic industrial photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Manufacturing",
+        "title": [
+          "73% are testing AI.",
+          "0% have it running."
+        ],
+        "big": "0%"
+      },
+      "sources": [
+        "MarketScale, 73% of Mid-Market Manufacturers Are Still Testing AI, With Zero at Full Deployment — https://www.marketscale.com/industries/industrial-iot/73-of-mid-market-manufacturers-are-still-testing-ai-with-zero-at-full-deployment",
+        "MarketScale, Most Mid-Sized Manufacturers Are Stuck in AI Pilot Purgatory, Kaufman Rossin Research Finds — https://www.marketscale.com/industries/industrial-iot/most-mid-sized-manufacturers-are-stuck-in-ai-pilot-purgatory-kaufman-rossin-research-finds",
+        "MarketScale, Most Mid-Market Manufacturers Are Stuck in AI Pilot Mode, and Their Data Infrastructure Is Why — https://www.marketscale.com/industries/industrial-iot/most-mid-market-manufacturers-are-stuck-in-ai-pilot-mode-and-their-data-infrastructure-is-why"
+      ]
+    },
+    {
+      "id": "marta-2026-11-12-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Starbucks rolled its AI inventory tool out to 11,300 stores in one month. It pulled the tool from all of them seven months later.",
+        "The AI counted syrup bottles and milk cartons across 11,300 stores. It kept confusing one for the other. Starbucks pulled it in May.",
+        "NomadGo's AI inventory tool claimed 99% accuracy. Nine months on the actual shelf said otherwise."
+      ],
+      "caption": "Starbucks rolled its AI inventory tool out to all 11,300 North American company-operated stores by the end of September 2025. By May 18, 2026, it had pulled the tool from every one of them.\n\nThe tool, NomadGo's \"Automated Counting,\" used LiDAR sensors and tablet cameras to tally stock. NomadGo had marketed 99% accuracy. Reuters reported the tool frequently miscounted and mislabeled the exact SKUs it was built to track - different milk types, different syrup bottles.\n\n→ Starbucks told NomadGo on April 3 that it was scrapping the tool\n→ Within days, the 30-person startup cut a large share of its staff\n→ Starbucks' actual fix wasn't a better model - it moved to one standardized manual counting process plus daily restocking\n\nThe tool didn't fail because nobody noticed the milk miscounts. It failed because it scaled to 11,300 stores before those miscounts got fixed at one.\n\nA pilot that reaches full rollout on schedule isn't automatically a success. It's a bigger blast radius for whatever the pilot never actually solved.\n\nDid your last AI rollout scale because the pilot proved out, or because the calendar said it was time?",
+      "hashtags": "#ContinuousImprovement #RetailOperations #SupplyChain #AIAdoption #OperationalExcellence",
+      "imageIdea": "A quiet coffee shop back-of-house stockroom at closing time, steel shelving stacked with milk cartons and flavored-syrup bottles in slightly disordered rows, a handheld tablet mounted on a small stand nearby displaying a frozen, blurred inventory-count error screen, warm overhead shop lighting fading into cool shadow at the back of the room, shallow depth of field, editorial retail-operations photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Lessons & ROI",
+        "title": [
+          "11,300 stores.",
+          "One scrapped AI tool."
+        ],
+        "big": "9 mo"
+      },
+      "sources": [
+        "GeekWire, Report: Starbucks scrapped an AI inventory tool and left a Seattle-area startup blindsided — https://geekwire.com/2026/report-starbucks-scrapped-an-ai-inventory-tool-and-left-a-seattle-area-startup-blindsided",
+        "Fortune, Starbucks quietly retired AI inventory agent after barista complaints about hallucinations — https://fortune.com/2026/05/28/starbucks-quietly-retired-ai-inventory-agent-barista-complaints-hallucinations/",
+        "The Next Web, Starbucks pulls its AI inventory tool nine months in, after it kept confusing the milks — https://thenextweb.com/news/starbucks-ai-inventory-retired-north-america",
+        "Supply Chain Dive, Starbucks ditches AI inventory system after just 9 months — https://supplychaindive.com/news/starbucks-ditches-ai-inventory-system-after-just-9-months/821104/"
+      ]
+    },
+    {
+      "id": "marta-2026-11-13-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "The FDA's new drug code doesn't take effect until 2033. Cencora is calling it a Y2K-level event anyway.",
+        "Seven years until the NDC-12 deadline. The executives closest to it are already calling it the next Y2K.",
+        "Everyone has seven years to get ready for a 12-digit drug code. DSCSA already showed what waiting on that clock costs."
+      ],
+      "caption": "The FDA's new drug code doesn't take effect until March 7, 2033. Cencora is already calling it a Y2K-level event.\n\nOn March 5, 2026, FDA finalized the rule moving the National Drug Code from 10 digits to 12. Matt Sample, Cencora's SVP of manufacturer and replenishment operations, and Neal Cooper of American Health Packaging made the comparison publicly on Drug Topics' Over the Counter Podcast: this isn't one company's IT upgrade, it's coordination across manufacturers, distributors, pharmacies, payers, and PBMs, all moving together.\n\n→ Seven years sounds like runway. It's closer to the minimum time needed to touch every item master, label, integration, and warehouse workflow still built around the old 10-digit code\n→ A three-year overlap period follows the 2033 date - systems must read 10-, 11-, and 12-digit codes at the same time, not switch over in one weekend\n→ Every year this sits unscheduled is a year of parallel work compressed into what's left\n\nDSCSA's deadlines already proved how this goes: the companies that started early tested a live exchange before enforcement; the ones that waited found out what their system couldn't do in the final quarter.\n\nHas your NDC-12 readiness work actually started, or is it still filed under 2032's problem?",
+      "hashtags": "#PharmaSupplyChain #NDC12 #Pharma #SupplyChainCompliance #Traceability",
+      "imageIdea": "A pharmaceutical distribution center item-master archive room, a long steel shelf lined with identical white pill bottles each carrying a blurred illegible barcode label, one bottle in the foreground wrapped with a second barcode label slightly overlapping the first, a wall calendar in soft focus in the background with a distant year circled faintly, cool clinical fluorescent lighting, shallow depth of field, editorial pharma-industry photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Pharma & Compliance",
+        "title": [
+          "NDC-12 isn't due until 2033.",
+          "The work starts now."
+        ],
+        "big": "7 yrs"
+      },
+      "sources": [
+        "Faegre Drinker, FDA Finalizes Rule Requiring 12-Digit National Drug Code (NDC) — https://www.faegredrinker.com/en/insights/publications/2026/3/fda-finalizes-rule-requiring-12-digit-national-drug-code-ndc",
+        "Cencora Newsroom, Matt Sample Discusses Upcoming DSCSA Developments With Drug Topics — https://cencora.com/newsroom/matt-sample-discusses-upcoming-dscsa-developments-with-drug-topics",
+        "rfxcel, What Is NDC-12? Understanding the Shift to a New Drug Code — https://rfxcel.com/?p=7975"
+      ]
     }
   ]
 }
