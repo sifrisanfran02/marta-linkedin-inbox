@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-24T00:00:00Z",
+  "generatedAt": "2026-11-14T00:00:00Z",
   "drafts": [
     {
       "id": "marta-2026-08-14-01",
@@ -1736,6 +1736,141 @@
         "Faegre Drinker, FDA Finalizes Rule Requiring 12-Digit National Drug Code (NDC) — https://www.faegredrinker.com/en/insights/publications/2026/3/fda-finalizes-rule-requiring-12-digit-national-drug-code-ndc",
         "Cencora Newsroom, Matt Sample Discusses Upcoming DSCSA Developments With Drug Topics — https://cencora.com/newsroom/matt-sample-discusses-upcoming-dscsa-developments-with-drug-topics",
         "rfxcel, What Is NDC-12? Understanding the Shift to a New Drug Code — https://rfxcel.com/?p=7975"
+      ]
+    },
+    {
+      "id": "marta-2026-11-16-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Gartner says 60% of supply chain disruptions will be resolved without a human by 2031. Its newest report, five days old, names who answers when the autonomous call is wrong.",
+        "By 2031, most disruptions won't wait for a planner to open the laptop. By 2027, Gartner says someone still has to own what happens when the model gets it wrong.",
+        "The algorithm will handle six in ten disruptions without you. Gartner's newest prediction says your title still goes on the ones it gets wrong."
+      ],
+      "caption": "Gartner predicts that by 2031, 60% of supply chain disruptions will be resolved without human intervention - the model senses the delay, reroutes the shipment, adjusts the plan, closes the loop, no planner involved.\n\nFive days ago, on November 9, Gartner published the piece that matters more: \"Top CSCO Predicts 2027: Championing Supply Chain AI Value and Risk Governance.\" The message is blunt - autonomy without governance doesn't remove the point of failure, it just moves it further from view.\n\nWhat Gartner is telling chief supply chain officers to have in place before 2027:\n→ A documented line between which decisions a system can close on its own, and which still route to a name\n→ A risk-governance layer that sits above the planning tool, not buried inside the vendor's black box\n→ A standing review of what the system decided last month, not just what it's deciding this week\n\nThe 2031 number is the easy part to believe. The harder part is that Gartner is putting the accountability question on the CSCO's desk now - three to five years before most of that autonomy arrives.\n\nIf 60% of your disruptions closed themselves next year, whose name would be on the ones that closed wrong?",
+      "hashtags": "#SupplyChain #AI #RiskGovernance #SupplyChainManagement #CSCO",
+      "imageIdea": "A dim supply chain control tower at night, a large curved wall display showing an abstract glowing logistics network of looping routes and nodes, one route branch suddenly rendered in red breaking off from the rest while the others glow calm blue, a high-back office chair pushed back and empty in front of the console, a blurred illegible nameplate card sitting on the desk beside the keyboard, cool cinematic blue lighting with a single warm accent, shallow depth of field, editorial corporate-tech photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "AI Governance",
+        "title": [
+          "60% of disruptions",
+          "will close themselves"
+        ],
+        "big": "60%"
+      },
+      "sources": [
+        "Gartner, Gartner Predicts 60% of Supply Chain Disruptions Will Be Resolved Without Human Intervention by 2031 (Mar 18, 2026) — https://www.gartner.com/en/newsroom/press-releases/2026-03-18-gartner-predicts-60-percent-of-supply-chain-disruptions-will-be-resolved-without-human-intervention-by-2031",
+        "Gartner Insights Abstract, Top CSCO Predicts 2027: Championing Supply Chain AI Value and Risk Governance (Nov 9, 2026) — https://www.gartner.com/en/documents/8614433",
+        "Inside Logistics, AI to handle majority of supply chain disruptions by 2031, says Gartner — https://www.insidelogistics.ca/artificial-intelligence-ai/ai-to-handle-majority-of-supply-chain-disruptions-by-2031-says-gartner/"
+      ]
+    },
+    {
+      "id": "marta-2026-11-17-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Pharma's best AI win this year wasn't a sharper demand forecast. It was a shipment exception resolved before anyone opened a ticket.",
+        "Gartner says 60% of enterprises running supply chain software will use agentic AI by 2030. In pharma today, the real gain is smaller than that - and more useful.",
+        "Ask a pharma supply chain lead what AI actually fixed this year. The answer is rarely the forecast. It's the exception nobody had to escalate."
+      ],
+      "caption": "At LogiPharma USA 2026 last month, pharma supply chain executives were asked where AI is actually paying off right now. Not demand sensing. Not network design. Exceptions - a shipment delay, a temperature-excursion flag, a demand shift at the distributor level - caught and routed before it turns into a stockout or a cold-chain incident.\n\nThat's a smaller claim than the one usually made about AI in pharma. It's also the one that's verifiable in a day-to-day operation, not a pilot deck.\n\nGartner's broader number for where this is heading: by 2030, 60% of enterprises using supply chain management software will have adopted agentic AI features, up from just 5% in 2025.\n\n→ Today: AI resolves the routine exception - the delayed PO, the flagged shipment - before a planner ever sees it\n→ By 2030 (Gartner): agentic features are standard in most SCM platforms, not an add-on module\n→ The gap between here and there isn't model capability. It's whether your exception queue has clean enough data for the resolution to be trusted\n\nIf AI is only as good as the exception it catches, what's the last one your team caught before it became a shortage?",
+      "hashtags": "#PharmaSupplyChain #AgenticAI #Pharma #DemandPlanning #SupplyChainManagement",
+      "imageIdea": "A pharmaceutical cold-chain distribution hub, a conveyor line of insulated shipping cartons with blurred illegible pharma labels, one carton diverted onto a side rail by an automated sorting arm while an amber alert light glows softly above it, a wall-mounted screen in the background showing a blurred abstract exception-queue dashboard, cool clinical LED lighting mixed with warm alert glow, shallow depth of field, editorial pharma-industry photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Pharma & AI",
+        "title": [
+          "The real pharma AI win:",
+          "the exception nobody saw"
+        ],
+        "big": "5% to 60%"
+      },
+      "sources": [
+        "Pharmaceutical Commerce, FAQ: How Is AI Being Deployed in Pharma Supply Chains? (Oct 19, 2026) — https://www.pharmaceuticalcommerce.com/view/faq-how-is-ai-being-deployed-in-pharma-supply-chains",
+        "Gartner, Gartner Forecasts Supply Chain Management Software with Agentic AI Will Grow to $53 Billion in Spend by 2030 (Apr 7, 2026) — https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-forecasts-supply-chain-management-software-with-agentic-ai-will-grow-to-53-billion-in-spend-by-2030",
+        "Food Logistics, Supply Chain Management Software with Agentic AI to Reach $53B in Spend by 2030: Gartner — https://www.foodlogistics.com/home/news/22964145/gartner-inc-supply-chain-management-software-with-agentic-ai-to-reach-53b-in-spend-by-2030-gartner"
+      ]
+    },
+    {
+      "id": "marta-2026-11-18-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Schaeffler's new AI agent doesn't run the line. That's exactly why it works.",
+        "Everyone's racing to put an agent in control of the factory floor. Schaeffler's agent isn't allowed to touch the machinery at all.",
+        "The most useful AI agent on a Schaeffler production line this year hasn't made a single decision. It just answers questions."
+      ],
+      "caption": "Schaeffler, working with Microsoft, Avanade and Accenture, became one of the first manufacturers to deploy Microsoft's Factory Operations Agent - piloted at its Schweinfurt site in Germany, on plant data pulled through Microsoft Fabric into Azure AI.\n\nWhat it does: an operator asks a question in plain language - why output dropped on this line this shift, which batch carried the quality deviation - and the agent answers from the plant's own data. No SQL query, no waiting on an analyst.\n\nWhat it explicitly does not do: control a single machine. It manipulates data, not equipment. The call to change a setting, stop a line, or escalate a defect still belongs to a person.\n\nThat boundary is the design choice worth copying, not the chat interface:\n→ It closes the gap between IT's data and OT's floor, without inheriting the authority to act on it\n→ Natural-language access replaces the analyst-as-bottleneck step, not the supervisor's judgment call\n→ Scope stays narrow on purpose - one plant, one data layer, before any talk of scaling\n\nMost \"the agent failed\" stories trace back to a system handed authority before anyone checked if it should have it. Schaeffler's starts from the opposite instinct.\n\nWhere on your floor would a question-answering agent save the most time this month - without ever being allowed to touch a machine?",
+      "hashtags": "#Manufacturing #Industry40 #AgenticAI #FactoryFloor #OperationalExcellence",
+      "imageIdea": "An industrial factory floor interior, a rugged handheld tablet mounted on a railing beside a production line showing a blurred abstract chat-interface glow with illegible text bubbles, a conveyor of metal bearing components passing in soft motion blur behind it, warm sodium work-lights mixed with cool blue machine-status indicators, dust and light haze in the air, shallow depth of field, cinematic industrial photography, no people in the foreground, no logos, no legible text.",
+      "cover": {
+        "kicker": "Manufacturing",
+        "title": [
+          "The agent that can't",
+          "touch the machine"
+        ],
+        "big": "1 plant"
+      },
+      "sources": [
+        "Microsoft Customer Story, Schaeffler drives data-driven manufacturing with Microsoft Fabric — https://www.microsoft.com/en/customers/story/20385-schaeffler-microsoft-fabric",
+        "Process Excellence Network, Schaeffler & Accenture pave way for industrial humanoid robots with NVIDIA & Microsoft tech — https://www.processexcellencenetwork.com/ai/news/schaeffler-accenture-industrial-humanoid-robots-nvidia-microsoft",
+        "Wired, AI Assistants Join the Factory Floor — https://wirednews.pages.dev/story/ai-swaps-desk-work-for-the-factory-floor"
+      ]
+    },
+    {
+      "id": "marta-2026-11-19-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Hormel didn't buy a smarter forecast. It bought one place where demand, supply and inventory decisions finally talk to each other.",
+        "70+ plants. One planning system. Hormel's chief supply chain officer didn't frame this as an AI project at all.",
+        "The upgrade that mattered at Hormel wasn't a better algorithm. It was deleting the handoff between three separate planning systems."
+      ],
+      "caption": "Hormel Foods went live this year with o9 Solutions' Digital Brain platform, built with Accenture, rolled out across more than 70 sites in its global network.\n\nChief Supply Chain Officer Will Bonifant's own framing, reported by Supply Chain Dive: connecting demand, supply and inventory decisions in one streamlined platform moves the company from reactive problem-solving toward proactive, data-driven planning.\n\nLook at what that actually replaces:\n→ Three planning functions that used to run on separate systems and reconcile in a meeting, now running on one shared data layer\n→ A seasonal and perishable-item forecast that updates against live supply signals, not a static plan revisited once a month\n→ Truckload and routing decisions made against the same numbers the demand planner is already looking at, not a day-old export\n\nNone of that required a breakthrough model. It required someone senior enough to kill the handoff between systems and own what replaced it.\n\nWhat's the one handoff in your planning cycle that, if it disappeared tomorrow, would save you the most rework?",
+      "hashtags": "#SupplyChain #DemandPlanning #FoodIndustry #ContinuousImprovement #SupplyChainManagement",
+      "imageIdea": "A food manufacturing control room overlooking a packaging line through a large window, a bank of monitors on the near wall showing abstract blurred flowcharts of demand, supply and inventory streams merging into a single glowing node, stacked pallets of sealed food cartons visible on the production floor beyond the glass, cool industrial lighting with warm accent from overhead line lights, shallow depth of field, editorial food-manufacturing photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Continuous Improvement",
+        "title": [
+          "70+ sites.",
+          "One planning system."
+        ],
+        "big": "70+"
+      },
+      "sources": [
+        "Supply Chain Dive, Hormel Modernizes Supply Chain with AI Planning Platform — https://www.supplychaindive.com/news/hormel-supply-chain-ai-planning-platform/816293/",
+        "Business Wire, o9 Goes Live at Hormel Foods to Modernize Planning Across the Company's Global Supply Chain Network (Mar 25, 2026) — https://www.businesswire.com/news/home/20260325008176/en/",
+        "o9 Solutions, o9 goes live at Hormel Foods to modernize planning across the company's global supply chain network — https://o9solutions.com/news/o9-goes-live-at-hormel-foods-to-modernize-planning-across-the-companys-global-supply-chain-network"
+      ]
+    },
+    {
+      "id": "marta-2026-11-20-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Your vendor's AI agent reroutes a shipment. The reroute breaks the cold chain. Whose signature is on that decision?",
+        "Nobody writes \"the vendor's agent did it\" into a root-cause report. Most contracts don't say who's accountable when it does.",
+        "The riskiest AI agent touching your supply chain this month probably isn't yours. It's your vendor's - and it's not in your contract."
+      ],
+      "caption": "A growing share of the AI acting inside your supply chain belongs to someone else: the 3PL's routing agent, the supplier's replenishment bot, the freight broker's pricing model.\n\nSupplyChainBrain's Think Tank named the problem directly: a single compromised or miscalibrated vendor agent can ripple across the entire partner network, and most companies have no visibility into what that agent is actually doing day to day.\n\nThe fix being recommended isn't a new tool. It's rework on the paperwork you already have:\n→ Add AI-behavior clauses to vendor SLAs - what the agent may decide alone, and what it must escalate to a person\n→ Require logging access so your team can see what a vendor's agent did, not just the outcome it produced\n→ Treat a vendor's AI the way you already treat a critical supplier - risk-scored and audited, not waved through on an NDA\n\nCISA and G7 partners pushed the same logic into a formal AI software bill of materials earlier this year - documenting what's inside an AI system the way you'd document what's inside a part.\n\nYour supplier scorecard likely has a quality column and a delivery column. Does it have one for what their AI is allowed to decide without telling you?",
+      "hashtags": "#SupplyChain #VendorRisk #AIGovernance #ThirdPartyRisk #SupplyChainManagement",
+      "imageIdea": "A warehouse loading dock at dusk, a clipboard holding a vendor service-level agreement document with blurred illegible clauses resting on a stack of pallets, a freight truck pulling away down the dock ramp with motion blur on its taillights, a faint overlay of glowing abstract blurred routing-line graphics projected across the scene suggesting an unseen automated decision, cool dusk lighting with warm dock-light accents, shallow depth of field, editorial logistics photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Vendor Risk",
+        "title": [
+          "Their agent made the call.",
+          "Your contract is silent."
+        ],
+        "big": "0"
+      },
+      "sources": [
+        "SupplyChainBrain, Managing Vendor AI Agent Risk in the Supply Chain — https://www.supplychainbrain.com/blogs/1-think-tank/post/44385-managing-vendor-ai-agent-risk-in-the-supply-chain",
+        "Trax Technologies, Managing Vendor AI Agent Risk in Logistics Operations — https://www.traxtech.com/ai-in-supply-chain/managing-vendor-ai-agent-risk-logistics-operations",
+        "TechInformed, CISA, G7 partners outline minimum AI SBOM elements — https://techinformed.com/cisa-g7-partners-outline-minimum-ai-sbom-elements/"
       ]
     }
   ]
