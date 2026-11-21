@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-14T00:00:00Z",
+  "generatedAt": "2026-11-21T00:00:00Z",
   "drafts": [
     {
       "id": "marta-2026-08-14-01",
@@ -1871,6 +1871,139 @@
         "SupplyChainBrain, Managing Vendor AI Agent Risk in the Supply Chain — https://www.supplychainbrain.com/blogs/1-think-tank/post/44385-managing-vendor-ai-agent-risk-in-the-supply-chain",
         "Trax Technologies, Managing Vendor AI Agent Risk in Logistics Operations — https://www.traxtech.com/ai-in-supply-chain/managing-vendor-ai-agent-risk-logistics-operations",
         "TechInformed, CISA, G7 partners outline minimum AI SBOM elements — https://techinformed.com/cisa-g7-partners-outline-minimum-ai-sbom-elements/"
+      ]
+    },
+    {
+      "id": "marta-2026-11-23-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Adoption of AI agents in supply chain just grew 6 points in a year. Belief in full automation fell 12.",
+        "The more companies actually run AI agents, the less they expect full autonomy anytime soon.",
+        "22% of supply chains have now deployed AI agents. Fewer of them, not more, think the whole thing runs itself in five years."
+      ],
+      "caption": "Adoption of AI agents in supply chain just grew 6 points in a year. Belief in full automation fell 12.\n\nCapgemini's new \"Resilient by Design\" report, published this month, surveyed 1,000 senior executives across 13 countries and four industries. The headline numbers move in opposite directions:\n→ 22% of organizations have now piloted or implemented AI agents in their supply chain, up from 16% in 2025\n→ Only 25% expect a fully automated supply chain within 3-5 years, down from 37% a year ago\n→ The share with no plans at all to explore AI agents fell from a third of respondents to 21%\n\nRead those three together and the pattern isn't retreat. It's correction. The organizations closest to actually running agents in production are the ones scaling back their timeline for full autonomy - because they've now seen what an agent can and can't own without a person in the loop.\n\nCapgemini's own framing: human oversight stays essential, not as a transition phase, but as a permanent design choice for how these systems run.\n\nHas running your first real agent pilot made you more confident in full automation, or less?",
+      "hashtags": "#SupplyChain #AgenticAI #AIStrategy #DigitalTransformation #OperationsStrategy",
+      "imageIdea": "Editorial 3D render of a dim operations control room, a large wall-mounted dual-axis graph glowing softly in blue light showing one curve rising and a second curve declining, rendered as abstract smooth light trails rather than legible chart labels, a single empty high-back chair facing the display, a translucent humanoid-shaped silhouette made of floating light particles partially dissolving on one side of the room suggesting receding full-automation expectations, cool cinematic blue lighting, shallow depth of field, no legible text, no people, realistic editorial tech photography.",
+      "cover": {
+        "kicker": "Agentic AI",
+        "title": [
+          "Agent adoption is up.",
+          "Full-autonomy belief is down."
+        ],
+        "big": "25%"
+      },
+      "sources": [
+        "Capgemini Research Institute, Resilient by Design: Reinventing Supply Chains with Human-Agent Operations (Nov 2026) — https://www.capgemini.com/wp-content/uploads/2026/11/Resilient-by-design-supply-chain-agentic-ai-executive-Brief_27889d.pdf",
+        "Supply & Demand Chain Executive, Capgemini: Supply Chain AI Agents Rise, but Why Full Automation Isn't Expected — https://www.sdcexec.com/software-technology/ai-ar/news/22978276/capgemini-supply-chain-ai-agents-rise-why-full-automation-isnt-expected",
+        "Capgemini Research Institute, How Organizations Are Combining Human Judgment with Supply Chain AI — https://www.capgemini.com/research-and-insight/reinventing-supply-chains/"
+      ]
+    },
+    {
+      "id": "marta-2026-11-24-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Only 5% of supply chain AI projects make it past the pilot. The other 95% aren't failing on the model.",
+        "Same AI, same budget, wildly different outcome. The difference was a committee, not a vendor.",
+        "If your agent pilot has no one assigned to graduate it, it's already stalled - you just haven't noticed yet."
+      ],
+      "caption": "Only 5% of supply chain AI initiatives have scaled past pilot into enterprise-wide use, according to a GEP and University of Virginia Darden School of Business study of large enterprises. The other 95% aren't failing on the model.\n\nThe study's top performers weren't running a better algorithm. They were running AI like a portfolio:\n→ Every use case moves through the same stages - evaluation, pilot, scale - instead of living as a one-off side project\n→ A named AI steering committee owns the decision to kill or graduate each one, instead of leaving it to whoever championed it that quarter\n→ Success is measured before the pilot starts, not explained afterward\n\nThe payoff for the 5% that got this right: triple-digit productivity gains on the processes they scaled, faster response times, fewer errors - not marginal improvement, a different category of result.\n\nThe gap between a pilot that dies quietly and one that scales company-wide usually isn't visible in the demo. It's visible in who's accountable for moving it to the next stage, and by when.\n\nDoes your last AI pilot have a named owner deciding whether it graduates, or is it still just \"promising\"?",
+      "hashtags": "#SupplyChain #AgenticAI #AIGovernance #SupplyChainManagement #DigitalTransformation",
+      "imageIdea": "Editorial photograph of a corporate boardroom table at dusk, a row of identical unmarked project folders lined up across the table, four folders closed and slightly dusty while one folder lies open under a focused desk lamp with a blurred illegible chart visible on its page, a small brass nameplate holder sitting empty beside the open folder, cool ambient office light contrasting with the warm lamp glow, shallow depth of field, no people, no logos, no legible text, realistic corporate-strategy editorial photography.",
+      "cover": {
+        "kicker": "AI Governance",
+        "title": [
+          "95% of AI pilots stall.",
+          "Governance is why."
+        ],
+        "big": "5%"
+      },
+      "sources": [
+        "GEP & University of Virginia Darden School of Business, The Supply Chain AI Readiness Report: Why Operational Discipline Determines Agentic AI Success — https://www.gep.com/research-reports/supply-chain-ai-readiness-report-why-operational-discipline-determines-agentic-ai",
+        "Supply & Demand Chain Executive, GEP: Just 5% Supply Chain AI Initiatives Successfully Moved Beyond Experimentation into Scale — https://sdcexec.com/software-technology/ai-ar/news/22967248/gep-just-5-supply-chain-ai-initiatives-successfully-moved-beyond-experimentation-into-scale",
+        "MHL News, Why Operational Discipline Determines Agentic AI Success — https://www.mhlnews.com/technology-automation/article/55377147/why-operational-discipline-determines-agentic-ai-success"
+      ]
+    },
+    {
+      "id": "marta-2026-11-25-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Roughly half of pharma manufacturing now happens outside your own walls. That's exactly where most AI quality pilots stall.",
+        "Your AI model can read every deviation in your own plant. It can't read the ones sitting in your CDMO's system.",
+        "Autonomous batch disposition is real. Autonomous batch release still isn't - and the gap between them is where the data lives."
+      ],
+      "caption": "Roughly half of pharma manufacturing now happens outside your own walls, and that share has been climbing for years as biologics production shifts to CDMOs. That's exactly where most AI quality pilots stall.\n\nISPE's own guidance on autonomous batch disposition is specific about what AI can and can't do under GMP: it can review a batch record, flag a deviation, cross-check against the master record and specs. The release decision still needs a qualified person's signature. That's not a technology limit - it's a deliberate one.\n\nThe quieter problem sits underneath it. A model trained only on your own plant's history can't see:\n→ A deviation pattern on the same equipment at your CDMO's site\n→ A raw-material lot flagged by another sponsor using the same contract manufacturer\n→ Drift building in a process your own team doesn't operate day to day\n\nFixing this isn't a model upgrade. It's a data-sharing clause in your next quality agreement - defining what deviation and batch data your CDMO actually has to feed back, in what format, on what cadence.\n\nIf your AI quality pilot only sees data from your own site, how much of your actual manufacturing footprint is it blind to?",
+      "hashtags": "#Pharma #GMP #PharmaSupplyChain #QualityAssurance #CDMO",
+      "imageIdea": "Editorial pharmaceutical photography of a stainless steel GMP cleanroom corridor, two identical batch record binders resting side by side on a steel pass-through window ledge, one binder softly lit and open with blurred illegible printed tables, the other partially obscured in shadow on the far side of a frosted glass partition suggesting a separate facility, a faint red deviation tag clipped to the shadowed binder, cool clinical lighting, shallow depth of field, no people, no logos, no legible text, realistic editorial pharma-industry photography.",
+      "cover": {
+        "kicker": "Pharma & AI",
+        "title": [
+          "AI reads your plant.",
+          "Not your CDMO's."
+        ],
+        "big": "50%"
+      },
+      "sources": [
+        "ISPE, Autonomous Batch Disposition: Transforming Pharmaceutical Manufacturing — https://ispe.org/pharmaceutical-engineering/ispeak/autonomous-batch-disposition-transforming-pharmaceutical",
+        "Trax Technologies, Pharmaceutical Supply Chain AI Deployment Requires Human Oversight for GxP Compliance — https://www.traxtech.com/ai-in-supply-chain/pharmaceutical-supply-chain-ai-deployment-requires-human-oversight-for-gxp-compliance",
+        "ING, With a Little Help From My Friends: The Importance of CDMOs Will Continue to Grow — https://think.ing.com/articles/with-a-little-help-from-my-friends-the-importance-of-cdmos-will-continue-to-grow/"
+      ]
+    },
+    {
+      "id": "marta-2026-11-26-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "A real stitching defect happens maybe once in ten thousand units. You can't train a vision model on that.",
+        "BMW didn't solve its vision-AI quality problem with more cameras. It solved it with 800,000 images nobody ever actually photographed.",
+        "The hardest part of AI quality inspection isn't the algorithm. It's getting enough pictures of the mistake."
+      ],
+      "caption": "A real stitching defect or a missing door-sill part doesn't happen often enough on a working line to train a vision model on actual photos alone. That's the quiet bottleneck behind most AI quality-inspection pilots, not the model itself.\n\nBMW's answer, built with Microsoft, NVIDIA and idealworks: SORDI, a synthetic dataset of more than 800,000 photorealistic images covering roughly 80 categories of production parts and resources - generated, not photographed, specifically so rare defects show up often enough to train on.\n\nWhat it's actually used for on the line:\n→ Recognizing the wrong door-sill variant has been installed and flagging it before the vehicle moves to the next station\n→ Catching missing or incorrectly colored stitching on leather components\n→ Cutting the time BMW's own teams need to build and deploy a new QA model for a specific part, reportedly by about two-thirds\n\nNone of that required BMW to wait for the defect to happen ten thousand more times. It required treating the training data itself as the engineering problem, before touching the model.\n\nIf your vision-AI quality pilot is stuck, is it the model underperforming, or has it simply never seen enough examples of the defect you care about?",
+      "hashtags": "#Manufacturing #ComputerVision #QualityControl #Industry40 #AIinManufacturing",
+      "imageIdea": "Editorial 3D render of an automotive assembly line quality-inspection station, a robotic camera arm positioned over a vehicle door sill on the line, a translucent holographic overlay beside it showing a grid of abstract blurred synthetic training images glowing softly like a digital contact sheet, soft industrial blue-white lighting with a faint warm highlight on the inspected part, shallow depth of field, no people, no logos, no legible text, realistic editorial industrial-technology photography.",
+      "cover": {
+        "kicker": "Manufacturing",
+        "title": [
+          "The bottleneck wasn't the model.",
+          "It was the training data."
+        ],
+        "big": "800K"
+      },
+      "sources": [
+        "BMW Group Press, BMW Group Publishes SORDI - the Largest Open-Source Dataset by Far for Super-Efficient AI Applications in Production — https://www.press.bmwgroup.com/global/article/detail/T0375993EN/bmw-group-publishes-sordi-the-largest-open-source-dataset-by-far-for-super-efficient-ai-applications-in-production",
+        "NVIDIA Customer Story, BMW Optimizes Production with AI and DGX Systems — https://www.nvidia.com/en-us/customer-stories/bmw-optimizes-production-with-ai-and-dgx-systems"
+      ]
+    },
+    {
+      "id": "marta-2026-11-27-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "The most scaled AI capability in supply chain isn't an agent. It's a better forecast input.",
+        "Cross-functional AI agents are supply chain's least mature use case. Demand sensing is its most scaled. Same research, same companies.",
+        "Before funding another autonomous-agent pilot, check what's actually paying off in your own planning cycle right now."
+      ],
+      "caption": "The most scaled AI capability in supply chain isn't an agent. It's a better forecast input.\n\nMcKinsey's latest consumer supply chain research found demand sensing is deployed at scale by 38% of participating organizations - the highest adoption of any AI use case measured. Cross-functional orchestration agents, the capability getting most of the conference-stage attention, came in as the least mature of the group.\n\nWhat demand sensing actually changes week to week, not someday:\n→ Pulls in point-of-sale, local weather and promotion signals instead of waiting for last month's shipment data to update the plan\n→ Shortens the forecast refresh cycle from monthly to weekly for fast-moving SKUs\n→ Narrows the range planners have to cover with safety stock, because the signal arrived days earlier\n\nIt's not glamorous. It doesn't demo well on a vendor stage next to a conversational agent. It also doesn't need anyone to solve governance, autonomy limits, or who-signs-off questions before it starts paying for itself.\n\nBefore the next budget cycle funds another agent pilot: has your actual weekly forecast gotten measurably better this year, and by how much?",
+      "hashtags": "#DemandPlanning #SupplyChain #Forecasting #DemandSensing #SupplyChainAI",
+      "imageIdea": "Editorial 3D render of a modern distribution warehouse interior, in sharp foreground a small wall-mounted panel glowing with a simple smooth demand-forecast curve updating in soft blue light above a scanner station, in the blurred background a large holographic cluster of abstract glowing agent-node icons dimming out of focus near the ceiling, contrast between the grounded sharp foreground and the hazy futuristic background, cool industrial lighting, shallow depth of field, no legible text, no people, no logos, realistic editorial supply-chain photography.",
+      "cover": {
+        "kicker": "Demand Planning",
+        "title": [
+          "Agents get the stage.",
+          "Demand sensing gets scaled."
+        ],
+        "big": "38%"
+      },
+      "sources": [
+        "Supply Chain Management Review / McKinsey, Rewiring the Consumer Supply Chain: An AI Use Case Roadmap — https://www.scmr.com/article/rewiring-the-consumer-supply-chain-an-ai-use-case-roadmap",
+        "McKinsey, Powering Supply Chain with Agentic AI — https://www.mckinsey.com/capabilities/operations/our-insights/powering-supply-chain-with-agentic-ai"
       ]
     }
   ]
