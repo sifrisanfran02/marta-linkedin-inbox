@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T00:00:00Z",
+  "generatedAt": "2026-11-28T00:00:00Z",
   "drafts": [
     {
       "id": "marta-2026-08-14-01",
@@ -2004,6 +2004,138 @@
       "sources": [
         "Supply Chain Management Review / McKinsey, Rewiring the Consumer Supply Chain: An AI Use Case Roadmap — https://www.scmr.com/article/rewiring-the-consumer-supply-chain-an-ai-use-case-roadmap",
         "McKinsey, Powering Supply Chain with Agentic AI — https://www.mckinsey.com/capabilities/operations/our-insights/powering-supply-chain-with-agentic-ai"
+      ]
+    },
+    {
+      "id": "marta-2026-11-30-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "55% of chief supply chain officers can't tell you the ROI on this year's AI spend. 67% of the budget is going to AI anyway.",
+        "Gartner just named the 2027 supply chain skill that actually matters. It's not deploying more AI. It's governing it.",
+        "Two Gartner numbers that don't belong in the same sentence: 67% of the tech budget goes to AI. 55% of CSCOs can't say what it returned."
+      ],
+      "caption": "55% of chief supply chain officers can't tell you the ROI on this year's AI spend.\n67% of the supply chain tech budget is going to AI anyway.\n\nThat's Gartner's own number, from a survey of 394 companies with at least $250 million in revenue, plus a separate study of 135 senior leaders on AI use cases and returns.\n\nThe gap isn't the model. It's the measurement.\n\nGartner's fix is blunt: tie every AI rollout to one named business outcome before you fund it, and size your change management to that outcome, not to the technology. Companies that do this see roughly double the ROI on their AI initiatives, per Gartner's own research.\n\nAnd on November 9, Gartner's \"Top CSCO Predicts 2027\" report named the next differentiator for supply chain leaders: not more AI deployment. Risk governance around the AI you already have running.\n\nDeployment was last year's scoreboard. Governance is this year's.\n\nIf your board asked you right now what return you're getting on this year's AI spend, could you answer in one sentence?",
+      "hashtags": "#SupplyChain #AI #SupplyChainAI #ROI #Gartner #AIGovernance",
+      "imageIdea": "A dim boardroom table at dusk, a stack of printed budget reports with blurred illegible rows of numbers, one page has a red circle hand-drawn around a blank cell, a calculator and a half-full coffee cup beside it, moody cinematic lighting, shallow depth of field, editorial corporate-finance photography style, no people, no legible text, no logos.",
+      "cover": {
+        "kicker": "AI ROI",
+        "title": [
+          "CSCOs still can't",
+          "prove the return"
+        ],
+        "big": "55%"
+      },
+      "sources": [
+        "Gartner Newsroom, Gartner Survey Finds Majority of Chief Supply Chain Officers Unclear on AI Investment Returns (Aug 5, 2026) — https://www.gartner.com/en/newsroom/press-releases/2026-08-05-gartner-survey-finds-majority-of-chief-supply-chain-officers-unclear-on-ai-investment-returns",
+        "Modern Distribution Management, Gartner: 55% of Supply Chain Chiefs Unclear on AI ROI — https://www.mdm.com/news/technology/ai/gartner-55-of-supply-chain-chiefs-unclear-on-ai-roi/",
+        "Gartner, Top CSCO Predicts 2027: Championing Supply Chain AI Value and Risk Governance (Nov 9, 2026, abstract) — https://www.gartner.com/en/documents/8614433"
+      ]
+    },
+    {
+      "id": "marta-2026-12-01-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "The EU just drafted the first GMP annex written specifically for AI in drug manufacturing. The FDA still hasn't.",
+        "Two regulators, one AI tool, two different rulebooks, and most quality teams haven't mapped the gap yet.",
+        "FDA says an authorized Quality Unit rep has to sign every AI output. The EU is writing that straight into GMP law. Different speeds, same destination."
+      ],
+      "caption": "The EU just drafted the first GMP annex written specifically for AI in drug manufacturing. The FDA still hasn't.\n\nAnnex 22, now moving through the EU GMP revision, is the first regulatory document built around AI use inside pharmaceutical manufacturing, per IFPMA's review of the draft [VERIFY exact scope].\n\nThe FDA's position so far: AI is allowed, but every AI-generated output or recommendation needs sign-off from an authorized Quality Unit representative. That's the standard it used in April 2026, when it issued its first AI-citing warning letter to a drugmaker. A standalone AI annex is still \"in development,\" per ISPE.\n\nIf you run GMP sites on both sides of the Atlantic, you are already validating the same AI tool against two different rulebooks, whether your quality team has mapped that yet or not.\n\nThe practical move: write your internal AI SOP to the stricter draft now, before Annex 22 is finalized, not after an inspector hands you the gap in writing.\n\nIf inspectors from both agencies walked into your plant tomorrow, would your AI validation file pass both?",
+      "hashtags": "#Pharma #GMP #AI #QualityAssurance #PharmaManufacturing #FDA",
+      "imageIdea": "A stainless steel pharmaceutical quality lab bench, an open validation binder with blurred illegible version-control tables, a small server status light glowing beside a folded lab coat draped on a chair, two identical binders stacked with slightly different colored tabs side by side, cool clinical blue-white lighting, shallow depth of field, editorial pharma-industry photography, no people, no logos.",
+      "cover": {
+        "kicker": "Pharma AI",
+        "title": [
+          "EU wrote an AI rule for GMP.",
+          "The FDA hasn't yet."
+        ],
+        "big": "1st"
+      },
+      "sources": [
+        "IFPMA, Regulatory Perspectives Paper: IT & AI in Manufacturing (2026) — https://www.ifpma.org/wp-content/uploads/2026/03/IFP_Regulatory-PP_IT-AI-in-Manufacturing_FA_Single-Pages.pdf",
+        "DLA Piper, FDA Warning Letter Highlights Risks of Using AI in Drug Manufacturing (Apr 2026) — https://www.dlapiper.com/en/insights/publications/2026/04/fda-warning-letter-highlights-risks-of-using-ai-in-drug-manufacturing",
+        "ISPE Podcast, Integration of Artificial Intelligence in the Pharmaceutical Industry: A US FDA Perspective — https://ispe.org/podcast/integration-artificial-intelligence-pharmaceutical-industry-a-us-fda-perspective"
+      ]
+    },
+    {
+      "id": "marta-2026-12-02-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Nearly 90% of plant-floor AI pilots are dead within a year. The ones still running never tried to replace the line.",
+        "A camera catches the wrong gasket on an oven and shuts down six feet of line. That's the whole AI rollout.",
+        "90% of plant AI pilots fail for the same reason: they didn't fit how the plant already works."
+      ],
+      "caption": "Nearly 90% of plant-floor AI pilots are dead within a year.\n\nThat's not my number. It's Protex AI co-founder Ciaran O'Mara's, quoted in Manufacturing Dive. His read: most pilots fail because the AI doesn't fit how the plant actually runs, not because the model is bad.\n\nOne plant that didn't die: GE Appliances' Roper Corp site in LaFayette, Georgia.\n\n→ Cameras already watching the line catch a misassembled part, like the wrong gasket on an oven, and shut down just that section while playing a loud alert.\n→ The same sensor data flags a motor running hot before it fails, so a repair gets scheduled instead of forced.\n→ None of it replaces the line or the operators. It layers onto cameras and sensors GE has been pulling data from for over a decade.\n\nA halted line already costs $300 to $500 a minute, per NPR's reporting. A fix that pays for itself inside one avoided breakdown is an easy sell. A fix that asks the floor to work differently usually isn't.\n\nWhat's the oldest data source on your line that nobody's connected to anything yet?",
+      "hashtags": "#Manufacturing #AI #Industry40 #PredictiveMaintenance #Factory",
+      "imageIdea": "An overhead industrial camera mounted above a stainless steel appliance assembly line, a motion-blurred oven door panel moving past on the conveyor, a small amber warning light illuminated nearby, blurred illegible control-panel readouts in the background, cool industrial lighting, shallow depth of field, realistic 3D render, editorial manufacturing-tech photography, no people, no logos.",
+      "cover": {
+        "kicker": "Manufacturing AI",
+        "title": [
+          "90% of floor AI pilots",
+          "die in year one"
+        ],
+        "big": "90%"
+      },
+      "sources": [
+        "Manufacturing Dive, What Manufacturing Plant Managers Think of the AI and Automation Boom — https://www.manufacturingdive.com/news/what-manufacturing-plant-managers-think-of-the-ai-and-automation-boom/832776/",
+        "NPR, 'It Can Outthink Me': How a Major Manufacturer Came to Embrace AI (Sep 1, 2026) — https://www.npr.org/2026/09/01/nx-s1-5869801/ai-manufacturing-jobs-data-factory"
+      ]
+    },
+    {
+      "id": "marta-2026-12-03-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "42% of supply chain leaders say AI cut their costs this year. Only 3% say it cut them by more than 20%.",
+        "There's a 39-point gap between AI that worked and AI that mattered. Most budgets get judged on the wrong side of it.",
+        "One distributor scoped its AI project to a single number: fill rate. It moved 5 to 8 points. Most projects never pick a number at all."
+      ],
+      "caption": "42% of supply chain leaders say AI cut their costs this year. Only 3% say it cut them by more than 20%.\n\nThat's McKinsey's gap between \"it worked\" and \"it mattered\", and most AI budgets get judged on the first number, not the second.\n\nOne case that landed closer to the second: a building-products distributor stood up an AI-enabled control tower and lifted fill rates 5 to 8%. Planners could ask questions straight against live data instead of waiting on a report. The project didn't try to cover the whole supply chain. It was scoped to one process, one metric, one network.\n\nThat scoping is the difference. \"AI across supply chain\" produces a lot of 42%-type results: technically true, hard to defend in a budget review. \"Fill rate on this network, up this much, since this date\" survives the review.\n\nBefore your next AI initiative gets funded, write down the one number it has to move and the date you'll check it.\n\nWhich one number is your current AI project actually supposed to move, and has it moved it yet?",
+      "hashtags": "#SupplyChain #AI #Logistics #OperationsManagement #ROI",
+      "imageIdea": "A dim logistics control-tower room at night, a bank of monitors glowing with blurred abstract line charts and heat-map grids, a warehouse visible through a large window beyond with stacked pallets under blue task lighting, cinematic depth of field, realistic photography, no people, no legible text, no logos.",
+      "cover": {
+        "kicker": "Supply Chain ROI",
+        "title": [
+          "AI cut costs.",
+          "For almost nobody, a lot."
+        ],
+        "big": "3%"
+      },
+      "sources": [
+        "McKinsey, AI Is Transforming Distribution Supply Chains, Turning Margin Pressure into a Competitive Advantage — https://www.mckinsey.com/industries/industrials/our-insights/distribution-blog/ai-is-transforming-distribution-supply-chains-turning-margin-pressure-into-a-competitive-advantage",
+        "McKinsey, Harnessing the Power of AI in Distribution Operations — https://www.mckinsey.com/industries/industrials-and-electronics/our-insights/distribution-blog/harnessing-the-power-of-ai-in-distribution-operations"
+      ]
+    },
+    {
+      "id": "marta-2026-12-04-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "AI got cheaper to turn on this year. Supply chain teams say it got harder to actually run. Here's why.",
+        "The tool isn't what's failing your AI pilot. The spreadsheet nobody owns is.",
+        "Supply Chain Management Review just named the real blocker on AI adoption, and it has nothing to do with the model."
+      ],
+      "caption": "AI tools got cheaper and easier to turn on this year. Supply chain teams are finding it harder, not easier, to actually run them.\n\nThat's the paradox Supply Chain Management Review laid out on November 18: as access improves, adoption gets harder. The reason isn't the model.\n\nThe blockers the article names are familiar to anyone who's run a pilot:\n- data nobody fully trusts\n- processes that split across three systems and two departments\n- a team that was never given time to own the rollout\n\nSo the AI gets layered on top of the same broken intake process, the same spreadsheet three people edit independently, the same PO data entered twice. The pilot \"fails.\" The tool gets blamed. The spreadsheet survives.\n\nBefore the next pilot gets greenlit, spend two weeks mapping where your demand or supply data actually breaks today, not where the project plan assumes it breaks. That mapping won't show up in a vendor demo. It's the part that actually determines whether the next AI project works.\n\nWhat's the one dataset in your operation that everyone quietly distrusts?",
+      "hashtags": "#SupplyChain #AI #DataQuality #OperationsManagement #ChangeManagement",
+      "imageIdea": "A cluttered desk workstation with multiple monitors displaying overlapping, blurred abstract spreadsheet grids and mismatched dashboard charts, tangled cables beneath the desk, warm practical desk lighting against a dim office background, shallow depth of field, realistic editorial photography, no people, no legible text, no logos.",
+      "cover": {
+        "kicker": "Fixing the Foundation",
+        "title": [
+          "AI got easier.",
+          "Using it didn't."
+        ],
+        "big": "3"
+      },
+      "sources": [
+        "Supply Chain Management Review, The AI Paradox in Supply Chain Management: New Technology, Old Problems (Nov 18, 2026) — https://www.scmr.com/article/why-supply-chain-ai-projects-struggle",
+        "Gartner Insights Abstract, CSCO AI Foundation Gaps — https://www.gartner.com/en/documents/8628133"
       ]
     }
   ]
