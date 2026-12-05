@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:00:00Z",
+  "generatedAt": "2026-12-05T00:00:00Z",
   "drafts": [
     {
       "id": "marta-2026-08-14-01",
@@ -2136,6 +2136,145 @@
       "sources": [
         "Supply Chain Management Review, The AI Paradox in Supply Chain Management: New Technology, Old Problems (Nov 18, 2026) — https://www.scmr.com/article/why-supply-chain-ai-projects-struggle",
         "Gartner Insights Abstract, CSCO AI Foundation Gaps — https://www.gartner.com/en/documents/8628133"
+      ]
+    },
+    {
+      "id": "marta-2026-12-07-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Everyone's budgeting for the autonomous supply chain. The newest State of Logistics report says that's still aspirational.",
+        "AI in logistics now breaks into four verbs: interpret, predict, recommend, execute. Only the first two are real at scale today.",
+        "The industry keeps asking when AI will run the supply chain. The 37th State of Logistics report answers: not yet, and don't overspend waiting for it."
+      ],
+      "caption": "Everyone's budgeting for the autonomous supply chain. The newest State of Logistics report says that's still aspirational.\n\nKearney wrote it, Penske presented it, CSCMP released it on June 16 - the 37th annual edition, now carrying a dedicated section: the State of AI in Logistics. Its framework splits AI value into four capabilities: interpret, predict, recommend, execute.\n\nThe caution most AI budget decks skip:\n→ The report flags the risk of over-investing in AI before the groundwork is there\n→ An autonomous supply chain - one where decisions execute without a person checking them - \"remains aspirational,\" not close\n→ The real near-term value sits in the first two capabilities: AI that interprets a demand signal and predicts an outcome, built on data that's actually clean\n\nExecution isn't a model problem anymore, per Kearney. It's a workflow-redesign and data-investment problem - the unglamorous part that never makes it onto a vendor slide.\n\nBefore you fund the next \"autonomous\" use case: does it actually execute a decision on its own, or does it just help someone interpret one faster?",
+      "hashtags": "#SupplyChain #AIStrategy #Logistics #SupplyChainManagement #DigitalTransformation",
+      "imageIdea": "An editorial photograph of a logistics operations desk at dusk: in sharp focus, a worn keyboard and dual monitors glowing with an abstract blurred data-cleaning spreadsheet grid; in the softly blurred background, a glossy presentation screen displays an abstract futuristic network-diagram graphic suggesting full automation, slightly overexposed and out of focus compared to the grounded foreground; cool blue practical desk lighting contrasting with a warm overexposed glow from the background screen; shallow depth of field; realistic editorial corporate-logistics photography; no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Supply Chain Strategy",
+        "title": [
+          "Autonomous supply chain:",
+          "still aspirational"
+        ],
+        "big": "4"
+      },
+      "sources": [
+        "CCJ Digital, 2026 State of Logistics Report: Persistent disruption is the new normal — https://www.ccjdigital.com/technology/artificial-intelligence/article/15828425/2026-state-of-logistics-report-forged-in-disruption",
+        "FreightWaves, 2026 State of Logistics Report: Volatility is the new normal — https://www.freightwaves.com/news/2026-state-of-logistics-report-volatility-new-normal",
+        "Modern Retail, The reality of AI supply chain hype — https://www.modernretail.co/operations/the-reality-of-ai-supply-chain-hype/",
+        "Kearney, 2026 State of Logistics key takeaways — https://www.kearney.com/documents/d/asset-library-291362522/2026-state-of-logistics-key-takeaways"
+      ]
+    },
+    {
+      "id": "marta-2026-12-08-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "83% of supply chain organizations have spent at least $3 million automating planning. Gartner still expects only 5% to let AI make real decisions by 2030.",
+        "The planning automation budget cleared $3 million at most companies. The decision authority it bought stays under 10% through 2030, per Gartner.",
+        "Everyone's buying planning automation. Gartner is betting almost none of that spend turns into actual AI decision-making by 2030."
+      ],
+      "caption": "83% of supply chain organizations have spent at least $3 million automating planning. Gartner still expects only 5% of them to let AI make at least 10% of planning decisions autonomously by 2030.\n\nThat gap is the whole story. Spend went up. Decision authority barely moved.\n\nGartner's own read on why:\n→ Routine decisions - replenishment quantities, order prioritization - have real room to automate\n→ Network design and inventory policy still need a person's judgment, and will for years\n→ Buse Aras, the Gartner analyst behind the forecast, puts it plainly: investment alone does not create AI readiness\n\nWhat's missing between the two numbers isn't more model accuracy. It's decision ownership, data quality, and an architecture built for it - the same three gaps Gartner keeps naming across its AI research this year, applied here to planning specifically.\n\nGartner's own framing of the fix: planners stop being data administrators and start being plan orchestrators - people who approve or override a recommendation, not people who assemble one by hand.\n\nOf your planning decisions today, how many would you actually let a model make without review - and is that number higher than it was a year ago?",
+      "hashtags": "#SupplyChain #DemandPlanning #SupplyChainPlanning #AgenticAI #SandOP",
+      "imageIdea": "An editorial photograph of a demand-planning office at dusk: a large wall-mounted screen displays an abstract blurred decision-flow diagram with most nodes dimmed gray and only a small cluster glowing green near the bottom, an empty chair pushed back from a desk with two monitors showing blurred spreadsheet grids, cool blue ambient lighting with one warm highlight on the glowing green cluster, shallow depth of field, realistic editorial corporate-operations photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Demand & Supply Planning",
+        "title": [
+          "5% will let AI decide.",
+          "95% still won't."
+        ],
+        "big": "5%"
+      },
+      "sources": [
+        "Gartner Newsroom, Gartner Predicts Only 5% of Organizations Will Make at Least 10% of Supply Chain Planning Decisions Autonomously by 2030 — https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030",
+        "Supply Chain 24/7, Gartner: Few Supply Chains Will Let AI Make Planning Calls by 2030 — https://www.supplychain247.com/article/gartner-autonomous-supply-chain-planning-2030/451_research",
+        "Supply Chain Digital, Gartner Predicts Low Uptake on AI Supply Chain Planning — https://supplychaindigital.com/news/gartner-predicts-low-uptake-on-ai-supply-chain-planning",
+        "MMH, AI-based supply chain automation growing slowly — https://www.mmh.com/article/ai_based_supply_chain_automation_growing_slowly"
+      ]
+    },
+    {
+      "id": "marta-2026-12-09-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "57% of manufacturers now use AI for predictive maintenance, up from 35% a year ago. Workforce constraints are still their #1 complaint.",
+        "Predictive maintenance adoption jumped 22 points in a year. The top challenge manufacturers report didn't move an inch.",
+        "Cement plants hit 78% predictive-maintenance adoption. Across manufacturing overall, what's slowing the rest down isn't the sensor."
+      ],
+      "caption": "57% of manufacturers now use AI for predictive maintenance, up from 35% a year earlier - a 22-point jump in twelve months. Workforce constraints are still their #1 complaint.\n\nThat's from Augury's State of Production Health 2026 report, 501 manufacturing leaders surveyed across the US, UK, Germany, and France.\n\nThe adoption numbers are real:\n→ 42% now run AI at scale across more than half their sites, up from 14% a year ago\n→ Cement leads every sector at 78% predictive-maintenance adoption\n→ 83% plan to increase AI investment again in 2026\n\nBut the top challenge cited wasn't the technology. It was workforce constraints and upskilling, named by 43% of respondents - ahead of unplanned downtime itself, at 40%.\n\nRead those two numbers together. Adoption at scale nearly tripled. The barrier manufacturers complain about most didn't shrink with it. A sensor that predicts a bearing failure still needs a trained person to read the alert, open the work order, and decide what happens next - and that person is the part of the system plants aren't investing in fast enough.\n\nIs your 2027 maintenance budget funding more sensors, or funding the people who have to act on what they say?",
+      "hashtags": "#Manufacturing #PredictiveMaintenance #Industry40 #WorkforceDevelopment #OperationalExcellence",
+      "imageIdea": "An editorial photograph of an industrial maintenance workshop floor, a wall-mounted vibration-sensor dashboard screen glowing with an abstract blurred upward trend graph, beside it an empty tool rack with several tool silhouettes missing and only outlines left behind, a hard hat resting on a nearby workbench next to a tablet showing a blurred alert notification, dim factory lighting mixed with a cool blue screen glow, shallow depth of field, realistic cinematic industrial photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Manufacturing",
+        "title": [
+          "Adoption jumped 22 points.",
+          "The workforce gap didn't close."
+        ],
+        "big": "43%"
+      },
+      "sources": [
+        "Manufacturing Dive (press release), Augury Report: Industrial AI Reaches a Tipping Point — https://manufacturingdive.com/press-release/20260608-augury-report-industrial-ai-reaches-a-tipping-point/",
+        "Global Cement, Cement's AI paradox — https://globalcement.com/magazine/articles/21310-cement-s-ai-paradox",
+        "Augury, The State of Production Health 2026 — https://www.augury.com/collateral/the-state-of-production-health-2026/",
+        "Augury, Survey: What 500 Manufacturers Want You to Know — https://www.augury.com/podcasts/survey-what-500-manufacturers-want-you-to-know/"
+      ]
+    },
+    {
+      "id": "marta-2026-12-10-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Teams with an AI-ready workforce hit a 71% project success rate. Everyone else: 28%. Only 17% of teams call themselves ready.",
+        "83% of supply chain leaders say their own people aren't ready for AI. That's the real adoption number nobody puts on the dashboard.",
+        "Same AI tools, a 43-point success gap. The difference was never the model - it was who was trained to use it."
+      ],
+      "caption": "Teams with an AI-ready workforce report a 71% AI project success rate. Teams that aren't ready report 28%. Only 17% of supply chain teams actually call their workforce ready.\n\nThat's from ASCM and DSCI's The People Paradox in Supply Chain AI Integration, released October 14, 2026 - 83% of surveyed leaders said their employees aren't prepared to use AI effectively.\n\nThe report scored AI maturity across 13 core supply chain functions on a 1-to-5 scale, where 5 means autonomous execution without human review. The average score: 1.94.\n\nWhat's actually holding that number down, per the report:\n→ Limited trust that AI can act on its own without a person checking it first\n→ Cybersecurity concerns nobody resolved before the rollout\n→ A long-standing inability to prove the project's ROI in numbers leadership accepts\n\nDSCI's Marko Kovacevic names the real category this sits in: \"a management challenge first and a technology challenge second.\"\n\nA 43-point gap in project success isn't a tooling difference. It's a training budget that either existed or didn't before the rollout started.\n\nBefore your next AI rollout: has your team actually been trained on it, or are they expected to figure it out from the demo?",
+      "hashtags": "#SupplyChain #WorkforceDevelopment #AIReadiness #ChangeManagement #SupplyChainManagement",
+      "imageIdea": "An editorial photograph of a warehouse training room, a whiteboard with a blurred illegible hand-drawn workflow diagram, a row of empty chairs facing it, one laptop left open on a front desk glowing with a blurred abstract training-module interface, soft afternoon light through tall industrial windows casting long shadows across the floor, shallow depth of field, realistic editorial corporate-operations photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Workforce & AI",
+        "title": [
+          "71% success with trained teams.",
+          "28% without."
+        ],
+        "big": "83%"
+      },
+      "sources": [
+        "FreightWaves, Workforce gaps keep supply chain AI stuck in pilot mode — https://www.freightwaves.com/news/ascm-dsci-supply-chain-ai-workforce-readiness-ascm-dsci",
+        "Supply Chain 24/7, 83% of Supply Chain Leaders Say Their Workers Aren't Ready for AI — https://www.supplychain247.com/article/supply-chain-ai-workforce-readiness-ascm-dsci-report/news",
+        "MarketScale, Supply chain teams with AI-ready staff report 71% AI project success, others 28% — https://www.marketscale.com/industries/transportation/supply-chain-teams-with-ai-ready-staff-report-71-ai-project-success-others-28",
+        "AJOT, New ASCM and DSCI research finds 83% of supply chain leaders say their workforce isn't ready for AI — https://www.ajot.com/news/new-ascm-and-dsci-research-finds-83-of-supply-chain-leaders-say-their-workforce-isnt-ready-for-ai"
+      ]
+    },
+    {
+      "id": "marta-2026-12-11-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Lonza fed a model 100+ historical batches from one customer. Output per batch went up 15% - and a human still made every call.",
+        "A CDMO just showed AI can lift batch output 15%. The part nobody skipped was the person who still signed off.",
+        "Four decades of process data sat mostly unused at one CDMO. One AI pass through 100+ batches turned it into a 15% output gain."
+      ],
+      "caption": "Lonza fed a model more than 100 historical batches from a single customer - reactor conditions, raw materials, feeding profiles, production outcomes - looking for the process-signal combinations that actually move titer and yield. Output per batch went up 15%. A human-in-the-loop expert still made every decision the model informed. [VERIFY: single-customer example, not yet confirmed company-wide]\n\nWilliam Blair's read, in a sell-side note: Lonza is in the early stages of building what it calls a \"cognitive CDMO\" - an intelligence layer meant to run on more than 40 years of accumulated process data. The firm called the early results promising, not proven at scale.\n\nLonza isn't skipping the harder part either. Its own leadership has said the data foundation needs to be in place before AI adds value, and a prototype built on this approach is only now piloting across two manufacturing sites in 2026.\n\nThe sequence worth copying isn't \"add AI to the process.\" It's: decades of batch records first, a human expert reviewing every model output second, a documented two-site pilot before any company-wide rollout third.\n\nIf your plant sat on 40 years of batch records tomorrow, could your team actually mine them for a signal - or are they just archived?",
+      "hashtags": "#PharmaManufacturing #CDMO #Pharma #ProcessOptimization #PharmaSupplyChain",
+      "imageIdea": "An editorial photograph of a biologics manufacturing control room: a bioreactor control panel in the foreground with blurred illegible batch-trend readouts on its screen, an open lab notebook resting nearby showing blurred handwritten process notes, racks of archived batch-record binders visible softly out of focus on shelving in the background, cool clinical lighting with a faint warm glow from the control panel, shallow depth of field, realistic editorial pharma-industry photography, no people, no logos, no legible text.",
+      "cover": {
+        "kicker": "Pharma Manufacturing",
+        "title": [
+          "100+ batches.",
+          "One human-reviewed 15% gain."
+        ],
+        "big": "15%"
+      },
+      "sources": [
+        "Pharma Manufacturing, Lonza sees AI as path to improved productivity, process optimization — https://www.pharmamanufacturing.com/sector/contract-manufacturing/article/55413009/lonza-sees-ai-as-path-to-improved-productivity-process-optimization",
+        "Lonza, 2025 Annual Report — Our Businesses — https://www.lonza.com/annualreport/2025/documents/LONZA_AR_2025_SCREEN_OUR_BUSINESSES.pdf",
+        "Pharma Manufacturing, Lonza CEO says the CDMO is 'not in a capacity race' — https://www.pharmamanufacturing.com/sector/contract-manufacturing/article/55412384/lonza-ceo-says-the-cdmo-is-not-in-a-capacity-race-with-competitors"
       ]
     }
   ]
