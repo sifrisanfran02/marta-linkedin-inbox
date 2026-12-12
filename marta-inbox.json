@@ -2276,6 +2276,136 @@
         "Lonza, 2025 Annual Report — Our Businesses — https://www.lonza.com/annualreport/2025/documents/LONZA_AR_2025_SCREEN_OUR_BUSINESSES.pdf",
         "Pharma Manufacturing, Lonza CEO says the CDMO is 'not in a capacity race' — https://www.pharmamanufacturing.com/sector/contract-manufacturing/article/55412384/lonza-ceo-says-the-cdmo-is-not-in-a-capacity-race-with-competitors"
       ]
+    },
+    {
+      "id": "marta-2026-12-15-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "83% of supply chains have bought the AI. Only 17% have actually changed how decisions get made.",
+        "Everyone's funding the AI pilot. Almost nobody is rewriting the org chart underneath it.",
+        "Gartner asked 140 supply chain leaders if AI changed how they work. 17% said yes."
+      ],
+      "caption": "83% of supply chains have bought the AI. Only 17% have actually changed how decisions get made.\n\nThat's the finding from Gartner's survey of 140 senior supply chain leaders at companies with revenue above $250 million, fielded in late 2025. Just 17% are pursuing an immediate, transformational redesign of their processes and workflows. The rest are running new tools on an old operating model.\n\nCaleb Thomson, the Gartner analyst behind the research, points to foundational readiness - not ambition - as the real constraint. A companion Gartner release names the two roadblocks leaders cite most often: technology integration and talent, not budget.\n\nI see the same sequence inside plants and distribution centers: the forecasting tool or the exception-handling agent goes live first. The decision rights - who can override the model, who owns an exception once it escalates - stay exactly where they were.\n\nSix months later, someone asks why the ROI isn't showing up. It's not a model problem. It's an org-chart problem.\n\nWhere does your supply chain sit in that 17/83 split, and what's actually stopping the redesign?",
+      "hashtags": "#SupplyChain #AI #SupplyChainStrategy #OperatingModel #DigitalTransformation",
+      "imageIdea": "An editorial corporate photograph: a dim modern boardroom with a long table, a faint glowing holographic network of nodes and connecting lines projected above the table representing an org structure, overlapping with a stack of printed organizational charts lying flat on the table underneath, cool blue hologram light contrasting with warm amber desk lighting, shallow depth of field, blurred illegible text on the papers, cinematic corporate-strategy photography, no people in focus, no logos.",
+      "cover": {
+        "kicker": "AI Strategy",
+        "title": [
+          "Only 17% redesigned",
+          "how decisions get made"
+        ],
+        "big": "17%"
+      },
+      "sources": [
+        "https://www.gartner.com/en/newsroom/press-releases/2026-05-06-gartner-survey-shows-ai-is-not-driving-supply-chain-operating-model-transformation",
+        "https://www.gartner.com/en/newsroom/press-releases/2026-04-29-gartner-survey-finds-technology-integration-and-talent-perceived-as-key-roadblocks-to-scaling-ai-in-supply-chain"
+      ]
+    },
+    {
+      "id": "marta-2026-12-16-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Forecasting models can cut error by up to 50%. Only 30% of companies say that value ever shows up.",
+        "The forecasting accuracy number everyone quotes is real. The adoption number nobody quotes is the problem.",
+        "Your demand model got smarter. Your planning meeting didn't catch up - that's where the value disappears."
+      ],
+      "caption": "AI-driven demand forecasting can cut forecast error by 20% to 50% and reduce product unavailability by up to 65%, according to McKinsey research cited across supply chain industry reporting. [VERIFY: figure via secondary reporting, original McKinsey report not directly reviewed]\n\nHere's the number that gets quoted far less: BCG's 2026 research on AI's mandate in supply chains found that less than 25% of companies show AI maturity at scale, and only about 30% report measurable AI value specifically in planning use cases.\n\nSame technology family. Wildly different outcomes. The gap isn't the model - it's what happens after the forecast prints.\n\nIn the plants and distribution networks I look at, the forecast usually improves before anyone touches the planning cadence around it: who reviews the exception, how fast a planner can override a number they don't trust, whether the S&OP meeting still runs on the old monthly rhythm.\n\nA better forecast sitting inside an unchanged weekly planning cycle doesn't become a better decision. It becomes a more accurate report that nobody acts on faster.\n\nWhich number matches your plant - the 50% or the 30% - and why?",
+      "hashtags": "#DemandPlanning #SupplyChainAI #Forecasting #MachineLearning #SupplyChain",
+      "imageIdea": "An editorial photograph of a distribution center planning office at night: a desk with a printed demand forecast report, the printed curve lines sharp and clean, set beside a window overlooking a dim warehouse floor where pallets sit stacked unevenly, cool blue warehouse light bleeding in against warm desk lamp light, shallow depth of field, blurred illegible numbers on the report, cinematic supply-chain editorial photography, no people in focus, no logos.",
+      "cover": {
+        "kicker": "Demand Planning",
+        "title": [
+          "The forecast improved.",
+          "The value didn't."
+        ],
+        "big": "30%"
+      },
+      "sources": [
+        "https://www.oracle.com/scm/ai-demand-forecasting/",
+        "https://www.bcg.com/assets/2026/executive-perspectives-ais-new-mandate-in-supply-chains.pdf"
+      ]
+    },
+    {
+      "id": "marta-2026-12-17-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Full autonomy on every exception is the wrong goal. Three tiers of it is what's actually shipping.",
+        "A late PO and a mis-shipped pallet are not the same decision. Most agentic AI rollouts treat them like they are.",
+        "The exception that costs you the least is the one agentic AI should touch first."
+      ],
+      "caption": "Full autonomy on every supply chain exception is the wrong target. What's actually working, per recent coverage in Supply Chain Management Review, is a three-tier model.\n\nTier one: routine, low-risk exceptions - a receiving discrepancy inside tolerance, a short-ship within an agreed buffer - get resolved by the agent, no human in the loop.\n\nTier two: higher-stakes cases get a recommendation. A planner approves or overrides it, but doesn't have to build the options list from scratch.\n\nTier three: novel or high-impact disruptions - a supplier plant fire, a port closure - stay human-led. The agent's job is to assemble options fast, not decide.\n\nSAP's own exception-management agent product page cites a 50% reduction in planner time spent handling exceptions. [VERIFY: vendor-reported figure, not an independent study]\n\nWhat decides whether tier one actually gets trusted isn't the model - it's the audit trail: what the agent saw, what it decided, and why, logged well enough that a planner stops double-checking it by hand.\n\nWhere would your team push tier-one authority to a machine first - receiving, routing, or something else?",
+      "hashtags": "#AgenticAI #SupplyChainAutomation #Logistics #SupplyChain #ExceptionManagement",
+      "imageIdea": "A realistic 3D render of a logistics control room at night: three stacked conveyor lanes feeding into a sorting hub, each lane lit by a different colored status light (calm green, cautious amber, alert red) shown as soft abstract glowing bands rather than legible text, a robotic sorting arm mid-motion over packages in the foreground, operator monitors glowing faintly out of focus in the background, cinematic industrial lighting, shallow depth of field, editorial logistics-technology photography, no people in focus, no logos.",
+      "cover": {
+        "kicker": "Agentic AI",
+        "title": [
+          "Three tiers,",
+          "not full autonomy"
+        ],
+        "big": "3"
+      },
+      "sources": [
+        "https://www.scmr.com/article/agentic-ai-supply-chain-exception-management",
+        "https://www.sap.com/products/scm/exception-management-agent.html"
+      ]
+    },
+    {
+      "id": "marta-2026-12-18-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "90% of manufacturers are experimenting with AI. 7% have scaled it past the pilot.",
+        "Siemens's newest Lighthouse factory didn't start with AI. It started with a digital twin nobody touched until it matched reality on screen.",
+        "The 5x return gap in manufacturing AI has nothing to do with which model you bought."
+      ],
+      "caption": "90% of manufacturers are at least experimenting with AI. Only 7% have scaled it across the enterprise, per McKinsey's research on AI in operations. The firms that embed it across multiple functions report roughly 5x higher capital returns than the ones running isolated pilots.\n\nSiemens's Nanjing site - recently named a World Economic Forum Global Lighthouse Factory - is the version of this that worked. Its production processes were planned and simulated fully in digital-twin form before a single machine was installed. AI applications went in on top of that twin, not instead of it.\n\nMcKinsey's framing of the broader research: manufacturers don't get the full value of AI when they deploy it into operations that are still sub-optimal underneath. [VERIFY: paraphrased from secondary coverage of the report, original text not directly reviewed]\n\nThe boring part - the tightened operating backbone, the twin that has to match the physical line before anyone trusts it - comes before the AI, not after it.\n\nWhere on your line would a digital twin have to be right before you'd trust an AI layer on top of it?",
+      "hashtags": "#Manufacturing #AI #DigitalTwin #OperationalExcellence #Industry40",
+      "imageIdea": "A realistic 3D render of a futuristic factory assembly line: a physical conveyor and robotic arms on one side, mirrored by a translucent glowing holographic duplicate of the same line floating just above it representing a digital twin, cool blue and white cinematic lighting, fine particle haze in the air, shallow depth of field, abstract blurred data readouts on floating panels, editorial industrial-technology photography, no people in focus, no logos, no legible text.",
+      "cover": {
+        "kicker": "Manufacturing AI",
+        "title": [
+          "Scaled AI needs",
+          "the backbone first"
+        ],
+        "big": "5x"
+      },
+      "sources": [
+        "https://www.mckinsey.com/capabilities/operations/our-insights/from-pilots-to-performance-how-coos-can-scale-ai-in-manufacturing",
+        "https://press.siemens.com/global/en/pressrelease/siemens-ai-powered-nanjing-facility-named-world-economic-forum-global-lighthouse"
+      ]
+    },
+    {
+      "id": "marta-2026-12-19-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "FDA's first AI-related cGMP warning letter wasn't about a model that failed. It was about nobody signing off on what it wrote.",
+        "A manufacturer let an AI agent draft its master batch records. The FDA's response: that's not a shortcut, that's a GMP violation.",
+        "21 CFR 211.186 requires one person to sign the master record and a second to check it. An AI agent is not that second person."
+      ],
+      "caption": "On April 2, 2026, the FDA sent warning letter 320-26-58 to Purolea Cosmetics Lab. The finding: the firm had used AI agents to draft drug specifications, procedures, and master production and control records - without the human review the regulation requires. [VERIFY: details per secondary reporting of the letter, original FDA document not directly reviewed]\n\nThis is widely described as the FDA's first warning letter citing AI misuse specifically in drug manufacturing documentation. [VERIFY]\n\nNothing about the AI's output was necessarily wrong. The violation was procedural: 21 CFR 211.186 requires a master production record to be prepared by one person, dated and signed, and independently checked by a second person. 211.22 puts that review inside the Quality Unit. An AI agent satisfies neither role, no matter how good the draft reads.\n\nThe lesson isn't \"don't use AI to draft documents.\" Drafting is fine. The lesson is that drafting and signing are two different jobs, and only one of them can ever belong to a model.\n\nIf an AI drafted your next master batch record tomorrow, could you name the two humans who are supposed to check it before it ships?",
+      "hashtags": "#PharmaManufacturing #GMP #Pharma #QualityAssurance #PharmaSupplyChain",
+      "imageIdea": "An editorial photograph of a pharmaceutical quality control archive: rows of GMP batch-record binders on steel shelving, one open binder on a stainless steel desk under cool clinical fluorescent lighting, a gloved hand holding a pen hovering just above a signature line, a laptop screen nearby showing blurred illegible document text, shallow depth of field, muted clinical color palette, editorial pharma-industry photography, no faces in focus, no logos, no legible text.",
+      "cover": {
+        "kicker": "Pharma GMP",
+        "title": [
+          "AI can draft it.",
+          "It can't sign it."
+        ],
+        "big": "1st"
+      },
+      "sources": [
+        "https://intuitionlabs.ai/articles/fda-ai-assisted-batch-record-review",
+        "https://intuitionlabs.ai/pdfs/fda-first-ai-cgmp-warning-letter-manufacturing-lessons.pdf"
+      ]
     }
   ]
 }
