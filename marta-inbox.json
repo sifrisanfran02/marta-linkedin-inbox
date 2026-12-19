@@ -2406,6 +2406,138 @@
         "https://intuitionlabs.ai/articles/fda-ai-assisted-batch-record-review",
         "https://intuitionlabs.ai/pdfs/fda-first-ai-cgmp-warning-letter-manufacturing-lessons.pdf"
       ]
+    },
+    {
+      "id": "marta-2026-12-21-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Every 2026 supply chain AI pitch was about how much to spend. Gartner's pitch for 2027 is about something harder to fake: whether the decisions got better.",
+        "84% of chief supply chain officers expect AI agents to influence less than 10% of cost of goods sold next year. Gartner still wants planners judged on AI decision quality.",
+        "The AI spending question is closed. Gartner's 2027 research opens a harder one: did any decision actually improve."
+      ],
+      "caption": "Every 2026 pitch deck answered the same question: how much to spend on supply chain AI. Gartner's newly published Predicts 2027 research, \"Realize Value from Supply Chain AI Investments,\" released December 10, asks a harder one: did any decision get better.\n\nThe research expects planners to be evaluated on the quality of AI-assisted decisions next year, with more than half of planning decisions drawing on AI resources in some form. [VERIFY exact wording of the prediction]\n\nHere's the number that keeps that honest: in a separate Gartner survey, 84% of chief supply chain officers say they expect autonomous agents to influence less than 10% of cost of goods sold. [VERIFY]\n\nSo most of the dollar impact for 2027 still runs through a person's judgment, with AI as an input, not the decision-maker.\n\nBefore you set your own 2027 AI goals, check three things:\n→ Name one planning decision that changed because of AI, not a dashboard that got prettier\n→ Decide now who's accountable when an AI-assisted call turns out wrong - the planner or the tool\n→ Build your roadmap around decision outcomes, not tool adoption counts\n\nWhich one is your 2027 plan actually tracking - adoption, or the decision itself?",
+      "hashtags": "#SupplyChain #AI #SupplyChainPlanning #DigitalSupplyChain #CSCO",
+      "imageIdea": "A minimalist editorial photograph of an empty control-tower style operations room at dusk, a long glass table with a single illuminated holographic network map floating just above its surface showing blurred abstract supply routes and glowing nodes, no legible labels or numbers, cool blue and amber ambient lighting, shallow depth of field, cinematic corporate-tech photography, no people, no logos, no readable text.",
+      "cover": {
+        "kicker": "2027 Outlook",
+        "title": [
+          "Agents touch under 10%",
+          "of COGS. Planners own the rest."
+        ],
+        "big": "84%"
+      },
+      "sources": [
+        "Gartner, Predicts 2027: Realize Value from Supply Chain AI Investments (Dec 10, 2026) — https://www.gartner.com/en/documents/8754253",
+        "Gartner Newsroom, Gartner Predicts Only 5% of Organizations Will Make at Least 10% of Supply Chain Planning Decisions Autonomously by 2030 — https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030",
+        "Gartner, Preparing Supply Chain Planners for the AI-Enabled Future — https://www.gartner.com/en/articles/supply-chain-planning-talent-readiness"
+      ]
+    },
+    {
+      "id": "marta-2026-12-22-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "A forecast can tell you a drug shortage is coming. It can't tell you where the damage shows up first. That gap is why one wholesaler stopped betting on a single model.",
+        "Cencora doesn't use one AI model to predict drug shortages. It uses three tools for three different jobs - and says one of them isn't really AI at all.",
+        "Between 8,000 and 10,000 drug codes are in some state of shortage at any given time. No single model is built to track all of that."
+      ],
+      "caption": "A forecast can tell you a drug shortage is rising. It can't tell you where the damage shows up first, or why the shortage itself might get worse the moment customers notice it.\n\nCencora's approach, described by VP Kyle Pudenz in a December 14 Pharmaceutical Commerce interview, splits the problem into three tools instead of one model:\n→ Machine learning estimates where shortage risk is climbing\n→ A knowledge graph links manufacturers, FDA actions, and geopolitical events to trace where that risk could travel next\n→ Generative AI lets a planner interrogate the output fast, instead of reading a static report\n\nCencora's team is blunt about the middle tool: the knowledge graph \"isn't true AI,\" just a different way of linking data. That distinction matters more than most vendor decks let on.\n\nThe scale problem behind all of this: between 8,000 and 10,000 individual drug codes sit in some state of shortage at any given time, according to Cencora. [VERIFY]\n\nAnd once customers anticipate a shortage, demand patterns shift fast enough that the forecast becomes part of what it's predicting.\n\nIf your shortage-prediction tool is one model doing three jobs, which job is it actually worst at?",
+      "hashtags": "#PharmaSupplyChain #Pharma #DrugShortages #SupplyChainAI #HealthcareSupplyChain",
+      "imageIdea": "A clinical pharmaceutical distribution center at night, rows of blurred medicine cartons on steel pallet racks fading into darkness, a translucent holographic network graph of glowing interconnected nodes projected above a stainless steel inspection table representing shortage-risk pathways, cool blue-white lighting, shallow depth of field, no legible text on any carton or label, editorial pharma-logistics photography, no people in focus, no logos.",
+      "cover": {
+        "kicker": "Pharma Supply Chain",
+        "title": [
+          "One model can't do",
+          "three different jobs"
+        ],
+        "big": "3"
+      },
+      "sources": [
+        "Pharmaceutical Commerce, Hidden Supplier Dependencies Behind Drug Shortages (Dec 14, 2026) — https://www.pharmaceuticalcommerce.com/view/hidden-supplier-dependencies-behind-drug-shortages",
+        "Pharmaceutical Commerce, Inside Cencora's Approach to AI-Driven Demand Sensing (Oct 14, 2026) — https://www.pharmaceuticalcommerce.com/view/inside-cencoras-approach-to-ai-driven-demand-sensing"
+      ]
+    },
+    {
+      "id": "marta-2026-12-23-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Retailers won the tariff deadline back in June. The freight risk this week is a completely different fight.",
+        "Christmas stock arrived in US ports 4 to 6 weeks early this year. Nobody built the AI for what happens to it while it waits.",
+        "The forecasting problem for this holiday season got solved in May. The exception-handling problem is live this week, in the yard."
+      ],
+      "caption": "Retailers won the tariff fight back in June. The freight risk this week, the week stock actually waits to move, is a different problem entirely.\n\nShipping executives told trade press that retailers pulled holiday imports forward by 4 to 6 weeks this year, pushing May and June container volume above expectations ahead of new tariffs that took effect July 24. NRF's December 9 release confirms import cargo is still running strong off that frontloading. [VERIFY exact weeks figure]\n\nThat inventory is now sitting in distribution centers and yards through Christmas week. C.H. Robinson's December freight update flags a different exposure for exactly this moment: longer trailer dwell times raising cargo-theft risk, with organized fraud increasingly targeting gift cards and digital payments moving through the same network. [VERIFY]\n\n→ The demand-and-tariff forecast was solvable months in advance, and most companies solved it\n→ Watching a trailer that's been sitting in a yard an extra day over the holiday is a different job for an agent than predicting demand\n→ Most \"AI in logistics\" budgets are still weighted toward the first problem, not the second\n\nIs your AI budget still pointed at the forecast, or has it moved to watching the yard?",
+      "hashtags": "#SupplyChain #Logistics #PeakSeason #Freight #SupplyChainRisk",
+      "imageIdea": "An aerial-angle editorial photograph of a shipping container yard at twilight in winter, rows of stacked shipping containers and parked trailers under sodium-vapor floodlights, light snow dusting the ground, long shadows stretching across the asphalt, a faint security camera silhouette slightly out of focus in the foreground, moody cinematic tone evoking dwell time and exposure, no legible text on any container, no people, no logos, realistic photographic style.",
+      "cover": {
+        "kicker": "Peak Season",
+        "title": [
+          "Stock arrived weeks early.",
+          "The risk moved downstream."
+        ],
+        "big": "6"
+      },
+      "sources": [
+        "National Retail Federation, Import Cargo Still Strong Amid High Consumer Demand and Announcement of Proposed New Tariffs (Dec 9, 2026) — https://nrf.com/media-center/press-releases/import-cargo-still-strong-amid-high-consumer-demand-and-announcement-of-proposed-new-tariffs",
+        "C.H. Robinson, December 2026 Freight Market Update, Retail — https://www.chrobinson.com/en-sg/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/industry-insights/retail/"
+      ]
+    },
+    {
+      "id": "marta-2026-12-24-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "58% of manufacturing maintenance teams are running AI. 79% of them saw downtime stay flat or get worse.",
+        "Half of manufacturers running AI on the floor have no metric for what it's actually doing to downtime.",
+        "AI adoption in maintenance jumped this year. Unplanned downtime didn't move for most of the plants that adopted it."
+      ],
+      "caption": "58% of manufacturing maintenance teams are now running AI. 79% of them saw unplanned downtime stay flat or get worse over the past year.\n\nThat's MaintainX's State of Industrial Maintenance 2026 report, 2,234 maintenance and operations leaders across the US and Canada. The breakdown, via FTI Consulting's read of the data: 45% reported the same downtime as a year earlier, 34% reported more. [VERIFY]\n\nThe AI isn't the problem. FTI's read is that predictive-maintenance adoption inside that 58% is comparatively thin, closer to 20%, and roughly half of manufacturers surveyed have no metric at all for what AI is doing to their operations. [VERIFY]\n\n→ You cannot scale what you're not measuring, and half the floor has no baseline to measure against\n→ \"Using AI\" and \"using AI for predictive maintenance specifically\" get reported as one number in most surveys, and they are not the same claim\n→ Before the next AI tool goes on a line, name the one downtime or OEE number it's supposed to move, then check it in 90 days\n\nWhat's the one downtime number your last AI deployment was supposed to move - and did anyone check it?",
+      "hashtags": "#Manufacturing #PredictiveMaintenance #Industry40 #SupplyChain #OperationalExcellence",
+      "imageIdea": "An industrial editorial photograph inside a manufacturing plant during night shift, a large analog gauge panel beside blurred digital dashboard screens showing abstract unreadable charts, mounted next to an idle conveyor line, warm sodium work-lights mixed with cool blue machine indicator lights, visible dust particles in the light beams, shallow depth of field, realistic industrial photography, no people in focus, no legible text, no logos.",
+      "cover": {
+        "kicker": "Manufacturing",
+        "title": [
+          "58% run AI.",
+          "79% see no downtime drop."
+        ],
+        "big": "79%"
+      },
+      "sources": [
+        "MaintainX, State of Industrial Maintenance 2026 — https://getmaintainx.com/state-of-industrial-maintenance-report",
+        "FTI Consulting, AI-Driven Predictive Maintenance — https://www.fticonsulting.com/insights/articles/ai-driven-predictive-maintenance-frontier-ebitda-operational-resilience",
+        "FTI Consulting, Structural Shift Reshaping Industrials: AI Integration — https://www.fticonsulting.com/insights/articles/structural-shift-reshaping-industrials-ai-integration"
+      ]
+    },
+    {
+      "id": "marta-2026-12-25-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "The mistake that defined 2026 in supply chain AI wasn't a bad pilot. It was mistaking the pilot for progress.",
+        "84% of manufacturers got real value from AI this year. Only about 1 in 5 of those wins ever left the site where it started.",
+        "This year's AI reports all drew the same shape: value proven in one corner, never carried past it."
+      ],
+      "caption": "The mistake that defined 2026 in supply chain AI wasn't a bad pilot. It was mistaking the pilot for progress.\n\nDeloitte's AI in Manufacturing 2026 survey of 140+ manufacturers found 84% already generate measurable value from AI. Only about 20% of those use cases have been scaled consistently across sites or enterprise-wide. [VERIFY]\n\nThe same shape showed up in report after report this year, from different analysts, different industries: value proven in one corner of the business, never carried past it.\n\n→ The gap usually isn't technical - a model tuned for one line typically works on the next one too\n→ The gap is organizational: who owns moving a proven use case off its original site, with what budget, on whose calendar\n→ Deloitte calls it a structural execution gap, which is a polite way of saying nobody owns the handoff\n\nIf you're thinking about next year's AI roadmap this week, between family and the fridge, don't start with what new thing to pilot. Start with which proven win from this year never left its first site, and whose job it is to move it.\n\nWhat's the one AI win from this year that never made it past where it started?",
+      "hashtags": "#SupplyChain #AI #Manufacturing #SupplyChainStrategy #YearInReview",
+      "imageIdea": "A quiet end-of-year editorial photograph of a single illuminated robotic arm standing isolated in one corner of an otherwise dark, empty factory floor, the rest of the plant fading into shadow and unused floor space, a faint string of small warm holiday lights draped along a distant steel beam adding subtle seasonal warmth without being a centerpiece, cinematic realistic industrial photography, shallow depth of field, no people, no legible text, no logos.",
+      "cover": {
+        "kicker": "Year in Review",
+        "title": [
+          "84% saw value.",
+          "20% made it scale."
+        ],
+        "big": "20%"
+      },
+      "sources": [
+        "Deloitte, AI in Manufacturing 2026 — https://www.deloitte.com/ch/en/Industries/industrial-construction/perspectives/ai-in-manufacturing.html",
+        "Deloitte, AI in Manufacturing (Germany) — https://www.deloitte.com/de/de/Industries/industrial-construction/research/ai-in-manufacturing.html"
+      ]
     }
   ]
 }
