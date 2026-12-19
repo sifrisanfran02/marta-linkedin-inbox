@@ -33,7 +33,22 @@ mezcla posts prácticos ("how we did it") con estratégicos (ROI, decisión).
 - **Tier 3 · Rigor/academia:** MIT CTL, MIT Sloan, Harvard Business Review.
 - **Tier 4 · Vendors (usa el caso, ignora el marketing):** Kinaxis, Blue Yonder, o9, SAP, ToolsGroup, Coupa.
 - **Tier 5 · Voices:** Lora Cecere (Supply Chain Shaman), Supply Chain Now.
-Prioriza lo de los últimos 7-14 días. **No inventes cifras ni fuentes.** Marca `[VERIFY]` lo que no confirmes.
+Prioriza lo de los últimos 7-14 días. **No inventes cifras ni fuentes.**
+
+## VERIFICACIÓN (obligatoria — el post es PÚBLICO y sale tal cual lo escribes)
+- **Verificas TÚ, durante la investigación, antes de escribir.** Cada cifra, fecha, cita, nombre y nombre de documento
+  que aparezca en el post debe estar confirmada en una página que realmente abriste (WebFetch), idealmente la fuente
+  primaria (informe, comunicado, carta de la FDA), no una nota que la cita.
+- Si solo la encuentras en cobertura secundaria: busca la fuente original. Si no la encuentras, **elimina ese dato**
+  o reescribe la frase para afirmar únicamente lo confirmado, atribuyéndolo ("según el comunicado de X"). Si dos
+  fuentes se contradicen, no uses el dato.
+- **PROHIBIDO escribir cualquier nota interna o marca entre corchetes en el texto público:** nada de `[VERIFY]`,
+  `[VERIFICAR]`, `[TODO]`, `[CHECK]`, ni avisos para el editor, en hooks, caption, hashtags ni cover. Las dudas se
+  resuelven investigando más o quitando el dato, nunca dejando una marca.
+- Registra tu verificación en el campo `claimsLog` de cada borrador (no se publica): una entrada por cada cifra o
+  dato duro, con la URL abierta y la frase exacta de esa página que lo respalda.
+- **Revisión final antes del push:** busca en el JSON de cada borrador (hooks, caption, hashtags, cover) cualquier
+  `[` ... `]` o la palabra VERIFY/VERIFICAR/TODO; si aparece, corrígelo y vuelve a revisar. No hagas push con marcas.
 
 ## BRAND VOICE (mandatory, English)
 - Second person, short sentences, tone of an **experienced peer (not salesy), zero hype**.
@@ -94,7 +109,8 @@ Forma de cada borrador (todo el contenido en INGLÉS):
   "hashtags": "#SupplyChain #AI #...",
   "imageIdea": "<prompt rico y elaborado para IA de imagen — ver sección de arriba, obligatorio>",
   "cover": { "kicker": "<short pillar label>", "title": ["<line 1>", "<line 2>"], "big": "<big number>" },
-  "sources": ["<url>", "<url>"]
+  "sources": ["<url>", "<url>"],
+  "claimsLog": [{ "claim": "<cifra o dato duro tal como aparece en el post>", "url": "<página abierta>", "quote": "<frase exacta de esa página que lo respalda>" }]
 }
 ```
 
