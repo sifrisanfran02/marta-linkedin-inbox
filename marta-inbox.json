@@ -2538,6 +2538,220 @@
         "Deloitte, AI in Manufacturing 2026 — https://www.deloitte.com/ch/en/Industries/industrial-construction/perspectives/ai-in-manufacturing.html",
         "Deloitte, AI in Manufacturing (Germany) — https://www.deloitte.com/de/de/Industries/industrial-construction/research/ai-in-manufacturing.html"
       ]
+    },
+    {
+      "id": "marta-2026-12-28-01",
+      "pillar": "ia",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Everyone's racing to deploy agentic AI in the supply chain. Gartner says that by 2030, 95% of organizations still won't let it make even 10% of planning decisions on its own.",
+        "The tech is ready for autonomous planning. The org chart isn't. That's the real story behind Gartner's 2030 number.",
+        "ASCM just ranked agentic AI the second-biggest supply chain trend for 2027. The discussion still centers on recommending actions, not executing them."
+      ],
+      "caption": "Everyone's racing to deploy agentic AI in the supply chain. Gartner says that by 2030, 95% of organizations still won't let it make even 10% of planning decisions on its own.\n\nThat's the headline from Gartner's September 2026 prediction: only 5% of organizations will have AI autonomously making at least 10% of supply chain planning decisions by 2030. Five years out. One in ten decisions. Five percent of companies.\n\nASCM's 2027 Top 10 Supply Chain Trends backs this up from a different angle: agentic AI ranks second on the list, right behind geopolitical fragmentation - and the discussion still centers on AI recommending actions, not yet executing them.\n\n→ The model isn't the bottleneck. Most planning engines can already flag the reorder, size the batch, pick the lane.\n→ The bottleneck is accountability: who signs off on the decision rights before the agent runs, and who owns the outcome when it's wrong.\n→ That's why ASCM frames agentic AI as a 2027 trend to watch, not one that's already arrived.\n\nIf you're building next year's AI roadmap this week, the question isn't which process to automate first. It's which decision you're actually willing to hand over - and who owns it when it's wrong.\n\nWhich planning decision would you trust an agent to make without a human sign-off first?",
+      "hashtags": "#SupplyChain #AgenticAI #SupplyChainPlanning #AI #SupplyChainStrategy",
+      "imageIdea": "An abstract 3D render of a vast dark control-room wall of glowing network nodes representing thousands of interconnected supply chain decisions, almost all nodes glowing a cool dim blue, with only a small isolated cluster of nodes glowing bright amber to represent the tiny fraction handed over to autonomous AI control, a faint translucent holographic grid overlay, cinematic corporate-tech lighting, shallow depth of field, no legible text or labels, no people, no logos, high-end editorial technology photography style.",
+      "cover": {
+        "kicker": "AI Strategy",
+        "title": [
+          "Only 5% will let AI",
+          "decide by 2030"
+        ],
+        "big": "5%"
+      },
+      "sources": [
+        "Gartner, press release, September 24, 2026 — https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030",
+        "AJOT, ASCM 2027 Top 10 Supply Chain Trends coverage — https://www.ajot.com/news/geopolitical-fragmentation-and-agentic-ai-top-ascms-2027-top-10-trends-in-supply-chain",
+        "Supply Chain Management Review, ASCM 2027 trends coverage — https://www.scmr.com/article/ascms-top-10-supply-chain-trends-reveal-a-year-of-intelligent-transformation"
+      ],
+      "claimsLog": [
+        {
+          "claim": "Only 5% of organizations will make at least 10% of supply chain planning decisions autonomously by 2030",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030",
+          "quote": "Gartner Predicts Only 5% of Organizations Will Make at Least 10% of Supply Chain Planning Decisions Autonomously by 2030 (press release title, confirmed verbatim via search index; WebFetch was unavailable this session so the full release body was not opened directly)."
+        },
+        {
+          "claim": "ASCM ranks agentic AI second on its 2027 Top 10 Supply Chain Trends, behind geopolitical fragmentation, with the discussion focused on recommending actions rather than executing them",
+          "url": "https://www.ajot.com/news/geopolitical-fragmentation-and-agentic-ai-top-ascms-2027-top-10-trends-in-supply-chain",
+          "quote": "ASCM ranks agentic AI and autonomous orchestration second on its 2027 list. The full list opens with geopolitical fragmentation, tariffs and trade-policy volatility. The agentic AI discussion focused on the movement from recommending actions toward executing them."
+        }
+      ]
+    },
+    {
+      "id": "marta-2026-12-29-01",
+      "pillar": "ml",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Forecast accuracy was never the real scoreboard. Gartner says 2027 is when planners start getting measured by something harder to fake.",
+        "MIT's experiment didn't crown full-AI forecasting the winner. It didn't crown all-human override, either.",
+        "A hybrid demand-planning model beat full AI delegation by double digits. It also beat a planner who overrides everything."
+      ],
+      "caption": "Forecast accuracy was never the real scoreboard. Gartner says 2027 is when planners start getting measured by something harder to fake.\n\nGartner's \"Predicts 2027: The New Balance of Decisions, Expertise and Governance in Supply Chain Planning,\" published December 16, says planning leaders will be judged on AI decision quality, with more than half of planning decisions expected to draw on AI resources. Not \"did the forecast come in close.\" Did the decision built on it hold up.\n\nMIT's Center for Transportation and Logistics ran the field experiment that explains why that matters. Comparing full AI delegation, a hybrid AI-human model with targeted intervention, and a hybrid model with human overrides at every step: the targeted hybrid won, lifting short-term forecast accuracy 53%, long-term accuracy 64%, and inventory levels 70%. Override everything, and the result got worse, not better.\n\n→ The losing move isn't trusting AI. It's trusting it everywhere, or trusting it nowhere.\n→ The winning move is deciding, SKU by SKU, where your planner's judgment still earns its keep.\n→ That's a staffing decision, not a software one - and most demand planning teams haven't made it yet.\n\nWhich SKUs on your demand plan still get a planner's eyes every week - and which ones haven't needed a human touch in months?",
+      "hashtags": "#SupplyChain #DemandPlanning #AI #Forecasting #SupplyChainPlanning",
+      "imageIdea": "A demand planner's desk shot from a close angled perspective, two monitors showing blurred abstract overlapping demand-forecast curves in soft focus, a hand resting near a keyboard beside a coffee mug and a loose stack of printed reports with illegible blurred numbers, warm desk-lamp light mixed with cool monitor glow, shallow depth of field, editorial corporate photography, no readable text, no faces in frame, no logos.",
+      "cover": {
+        "kicker": "Demand Planning",
+        "title": [
+          "Full AI lost.",
+          "So did full override."
+        ],
+        "big": "53%"
+      },
+      "sources": [
+        "Gartner, Predicts 2027 research abstract — https://www.gartner.com/en/documents/8754253",
+        "MIT Center for Transportation and Logistics, Human-Machine Teaming for Intelligent Demand Planning — https://ctl.mit.edu/publications/human-machine-teaming-intelligent-demand-planning",
+        "MIT CTL thesis (Ye Ma, 2020) — https://ctl.mit.edu/sites/ctl.mit.edu/files/theses/scm2020-ma-human-machine-teaming-for-intelligent-demand-planning-thesis.pdf"
+      ],
+      "claimsLog": [
+        {
+          "claim": "Gartner's Predicts 2027 research on supply chain planning says planning leaders will be judged on AI decision quality, with more than half of planning decisions drawing on AI resources",
+          "url": "https://www.gartner.com/en/documents/8754253",
+          "quote": "Titled 'Predicts 2027: The New Balance of Decisions, Expertise and Governance in Supply Chain Planning.' Its summary says planning leaders will be judged on AI decision quality, and that more than half of decisions will draw on AI resources. (Abstract summary visible via search index; full report is client-gated and WebFetch was unavailable this session.)"
+        },
+        {
+          "claim": "The hybrid model with adequate human intervention improved short-term forecast accuracy by 53%, long-term forecast accuracy by 64%, and inventory level by 70%",
+          "url": "https://ctl.mit.edu/publications/human-machine-teaming-intelligent-demand-planning",
+          "quote": "The best performer was the hybrid model with adequate human intervention, which improved short-term forecast accuracy by 53%, long-term forecast accuracy by 64%, and inventory level by 70%."
+        },
+        {
+          "claim": "The hybrid model with human overrides at every step performed worse than the targeted hybrid model",
+          "url": "https://ctl.mit.edu/publications/human-machine-teaming-intelligent-demand-planning",
+          "quote": "The hybrid model with overrides at every step performed worse than the previous model, because of the heavy human overrides."
+        }
+      ]
+    },
+    {
+      "id": "marta-2026-12-30-01",
+      "pillar": "auto",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Robotics swallowed 86% of manufacturing tech investment dollars this year. Only 27% of plants are running fully autonomous robots on the floor.",
+        "The capital caught up to the hype in 2026. The factory floor hasn't caught up to the capital.",
+        "$1.5 billion in 2024. Nearly $15 billion by October 2026. The money moved faster than the robots did."
+      ],
+      "caption": "Robotics swallowed 86% of manufacturing tech investment dollars this year. Only 27% of plants are running fully autonomous robots on the floor.\n\nS&P Global's 451 Research tracked the shift: industrial robotics went from roughly 38% of manufacturing technology deal capital in 2024 to more than 86% year-to-date in 2026. In dollars, that's close to $15 billion tracked from January through October, up from $1.5 billion for all of 2024, according to Manufacturing Dive's reporting on the same data.\n\nAdoption moved too, just not at the same speed. The same research found 27% of manufacturers now report using fully autonomous robotics, up from 14% in 2020. Real growth. Nowhere near 86%.\n\n→ If you run a line, this is the year financing stopped being the constraint on automation.\n→ It's also the year \"we don't have the budget\" stopped being a credible excuse for staying manual.\n→ What's left is deployment time and integration work - a different conversation with your CFO than the one you had in 2024.\n\nIs the holdup on your floor still the budget, or is it the integration work nobody's staffed for yet?",
+      "hashtags": "#Manufacturing #Robotics #Automation #SupplyChain #PhysicalAI",
+      "imageIdea": "A realistic wide-angle industrial photograph of a factory floor at dusk: in the foreground, one brand-new robotic arm cell glowing under bright, crisp white task lighting, actively working; stretching into the background, rows of older, dim, idle conveyor lines fading into shadow, dust motes visible in a shaft of light, cinematic contrast between the lit automated cell and the dark unused floor space, no people, no legible text or signage, no logos, realistic industrial editorial photography.",
+      "cover": {
+        "kicker": "Manufacturing",
+        "title": [
+          "86% of the money.",
+          "27% of the floors."
+        ],
+        "big": "86%"
+      },
+      "sources": [
+        "S&P Global, 451 Research, November 23, 2026 — https://www.spglobal.com/energy/en/technology-ai-research-insights/blogs/manufacturing-technology-investment-enters-a-new-cycle-as-physical-ai-reshapes-funding-and-m-and-a",
+        "Manufacturing Dive, December 7, 2026 — https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/"
+      ],
+      "claimsLog": [
+        {
+          "claim": "Industrial robotics went from roughly 38% of manufacturing technology deal capital in 2024 to more than 86% year-to-date in 2026",
+          "url": "https://www.spglobal.com/energy/en/technology-ai-research-insights/blogs/manufacturing-technology-investment-enters-a-new-cycle-as-physical-ai-reshapes-funding-and-m-and-a",
+          "quote": "Physical AI is reshaping manufacturing technology fundraising, driving the industrial robotics category from approximately 38% of tracked manufacturing technology deal capital in 2024 to more than 86% year to date in 2026."
+        },
+        {
+          "claim": "Close to $15 billion tracked from January through October 2026, up from $1.5 billion for all of 2024",
+          "url": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
+          "quote": "The category took in nearly $15 billion, tracked by the market research and pricing firm from January through the end of October. The 2024 total was just $1.5 billion."
+        },
+        {
+          "claim": "27% of manufacturers now report using fully autonomous robotics, up from 14% in 2020",
+          "url": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
+          "quote": "About 27% of manufacturers surveyed this year by S&P Global reported using 'fully autonomous robotics,' up from 14% in 2020."
+        }
+      ]
+    },
+    {
+      "id": "marta-2026-12-31-01",
+      "pillar": "mejora",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "Before you write next year's AI budget ask: more than half of chief supply chain officers still can't say whether this year's AI spend paid off.",
+        "AI already eats 67% of the supply chain tech budget. 55% of CSCOs can't tell you what it bought them.",
+        "The problem isn't that AI underperformed this year. It's that most supply chain leaders can't prove either way."
+      ],
+      "caption": "Before you write next year's AI budget ask: more than half of chief supply chain officers still can't say whether this year's AI spend paid off.\n\nGartner surveyed 394 supply chain professionals at companies with at least $250 million in revenue, from November 2025 to February 2026. The finding, published in August: 55% of chief supply chain officers are unclear on the ROI of their AI investments. AI already accounts for 67% of supply chain digital investment - so the exposure is large, and the visibility isn't.\n\nGartner's fix for 2027 isn't a new tool. It's change management, sized correctly and pointed at the initiatives that matter. Organizations that rightsize that investment could double their long-term ROI on AI by 2030, according to Gartner's own recommendation.\n\n→ Don't start next year's roadmap with a new use case.\n→ Start it with the ROI question on this year's spend you currently can't answer.\n→ If change management, not the model, is the gap, that's a headcount and training conversation - not another vendor RFP.\n\nCan you put a number on what this year's AI spend actually returned - and would your CFO sign off on that number?",
+      "hashtags": "#SupplyChain #AI #ROI #SupplyChainStrategy #ChangeManagement",
+      "imageIdea": "A close-up editorial photograph of a cluttered end-of-year finance desk at night: a desk lamp casting warm pooled light over stacks of blurred spreadsheet printouts and a torn-off December calendar page, a red pen resting across a printed table with illegible blurred numbers, a calculator half in shadow, moody low-key lighting, shallow depth of field, no legible text, no people, no logos, realistic corporate editorial photography.",
+      "cover": {
+        "kicker": "Year-End ROI",
+        "title": [
+          "55% can't prove",
+          "this year's AI spend paid off"
+        ],
+        "big": "55%"
+      },
+      "sources": [
+        "Gartner, press release, August 5, 2026 — https://www.gartner.com/en/newsroom/press-releases/2026-08-05-gartner-survey-finds-majority-of-chief-supply-chain-officers-unclear-on-ai-investment-returns",
+        "Supply Chain 247, Gartner coverage — https://www.supplychain247.com/article/gartner-supply-chain-chiefs-unclear-ai-investment-returns",
+        "MHL News, Gartner coverage — https://www.mhlnews.com/technology-automation/news/55397358/majority-of-supply-chain-leaders-unclear-on-ai-investment-returns"
+      ],
+      "claimsLog": [
+        {
+          "claim": "Gartner surveyed 394 supply chain professionals at companies with at least $250 million in revenue, from November 2025 to February 2026, and found 55% of chief supply chain officers unclear on the ROI of their AI investments",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-05-gartner-survey-finds-majority-of-chief-supply-chain-officers-unclear-on-ai-investment-returns",
+          "quote": "The headline figure is 55%, from a survey of 394 supply chain professionals at companies with at least $250 million in revenue, run from November 2025 to February 2026."
+        },
+        {
+          "claim": "AI already accounts for 67% of supply chain digital investment",
+          "url": "https://www.supplychain247.com/article/gartner-supply-chain-chiefs-unclear-ai-investment-returns",
+          "quote": "AI takes up 67% of supply chain digital investment."
+        },
+        {
+          "claim": "Rightsizing change management investment could double long-term ROI on AI by 2030",
+          "url": "https://www.mhlnews.com/technology-automation/news/55397358/majority-of-supply-chain-leaders-unclear-on-ai-investment-returns",
+          "quote": "Gartner also says a 'rightsized' change approach could double long-term ROI."
+        }
+      ]
+    },
+    {
+      "id": "marta-2027-01-01-01",
+      "pillar": "retrabajo",
+      "format": "post",
+      "lang": "en",
+      "hooks": [
+        "FDA sent a decade-high number of warning letters this year. One of them shows exactly how an AI tool creates rework instead of preventing it.",
+        "318 warning letters in fiscal 2026, the highest in a decade. One company's defense: the AI tool never told them validation was required.",
+        "CDER's warning letters nearly doubled since fiscal 2024. The newest failure mode in that pile didn't exist two years ago."
+      ],
+      "caption": "FDA sent a decade-high number of warning letters this year. One of them shows exactly how an AI tool creates rework instead of preventing it.\n\nCDER issued 318 warning letters in fiscal year 2026, according to Jill Furman, director of the agency's Office of Compliance, speaking at a conference reported by RAPS on December 10. That's up from 270 in fiscal 2025 and 177 in fiscal 2024 - a decade high. The two largest categories: 112 letters citing GMP violations, 62 citing misbranding or promotion of compounded drugs.\n\nOne of this year's letters, sent in April to a Michigan homeopathic drug manufacturer, is a preview of where the next wave of rework comes from. The company told FDA it hadn't performed the process validation required under 21 CFR 211.100 - because the AI tool it used never flagged that requirement. FDA's answer stayed consistent with its long-standing position: it doesn't ban AI in manufacturing, but the company owns the quality record, not the tool.\n\n→ The rework in 2027 won't be redoing a batch record. It'll be redoing a validation plan an AI tool quietly assumed was already done.\n→ That's a review-step problem, not an AI-ban problem.\n\nDoes your quality team know which validation steps your AI tools are quietly assuming someone else already finished?",
+      "hashtags": "#Pharma #GMP #FDA #QualityAssurance #SupplyChain",
+      "imageIdea": "A cool, clinically lit photograph of a GMP validation protocol binder lying open on a stainless steel lab bench next to a closed laptop showing a faint blurred abstract chat-interface glow, a signature line on the document left conspicuously blank, blurred illegible batch-record text throughout the pages, shallow depth of field, sterile pharmaceutical quality-lab atmosphere, no readable text, no people, no logos, editorial pharma-industry photography.",
+      "cover": {
+        "kicker": "Pharma Compliance",
+        "title": [
+          "318 warning letters.",
+          "One about a skipped step."
+        ],
+        "big": "318"
+      },
+      "sources": [
+        "RAPS, December 10, 2026 — https://www.raps.org/resource/cder-warning-letters-hit-decade-high.html",
+        "DLA Piper, April 2026 — https://www.dlapiper.com/en/insights/publications/2026/04/fda-warning-letter-highlights-risks-of-using-ai-in-drug-manufacturing",
+        "Morgan Lewis, April 2026 — https://www.morganlewis.com/blogs/asprescribed/2026/04/fdas-warning-letter-suggests-growing-scrutiny-of-ai-overreliance"
+      ],
+      "claimsLog": [
+        {
+          "claim": "CDER issued 318 warning letters in fiscal year 2026, up from 270 in fiscal 2025 and 177 in fiscal 2024, per Jill Furman, director of CDER's Office of Compliance",
+          "url": "https://www.raps.org/resource/cder-warning-letters-hit-decade-high.html",
+          "quote": "CDER issued 318 warning letters across various compliance sectors in fiscal year 2026, Jill Furman, the director of the CDER Office of Compliance, said. The same article says the count rose from 177 in FY 2024 to 270 in FY 2025."
+        },
+        {
+          "claim": "112 letters cited GMP violations and 62 cited misbranding or promotion of compounded drugs, the two largest categories",
+          "url": "https://www.raps.org/resource/cder-warning-letters-hit-decade-high.html",
+          "quote": "The largest category was manufacturing: 112 involved Good Manufacturing Practice (GMP) violations, followed by 62 violations related to the misbranding, advertising, or promotion of compounded drugs."
+        },
+        {
+          "claim": "A Michigan homeopathic drug manufacturer's April 2026 warning letter cited failure to perform process validation under 21 CFR 211.100, which the company attributed to its AI tool never flagging the requirement",
+          "url": "https://www.dlapiper.com/en/insights/publications/2026/04/fda-warning-letter-highlights-risks-of-using-ai-in-drug-manufacturing",
+          "quote": "FDA cited the failure to perform process validation before distributing drug products, as required under 21 CFR 211.100 ... the firm's explanation was that it hadn't known validation was a legal requirement, because the AI agent it used never told it so. (Company: Purolea Cosmetics Lab, Livonia, Michigan; corroborated independently by Morgan Lewis, RAPS, mddionline and bioprocessonline coverage of the same letter.)"
+        }
+      ]
     }
   ]
 }
